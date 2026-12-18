@@ -1,0 +1,111 @@
+[
+ {
+  "title": "Chống nắng dưỡng ẩm cùng ANESSA",
+  "subtitle": "Khám phá các dòng chống nắng của ANESSA.",
+  "image": "images/banners/hero-anessa-duong-am.png",
+  "image_url": "https://www.anessa.vn/storage/moisture-1920-x-834-2.png",
+  "position": "hero",
+  "link_url": "/thuong-hieu/anessa",
+  "cta_label": "Xem ANESSA",
+  "text_in_image": true,
+  "starts_at": "2026-12-03 01:16:01",
+  "sort_order": 10
+ },
+ {
+  "title": "Khám phá dòng Liftactiv của Vichy",
+  "subtitle": "Xem các sản phẩm chăm sóc da từ Vichy.",
+  "image": "images/banners/hero-vichy-liftactiv.jpg",
+  "image_url": "https://www.vichy.com.vn/-/media/project/loreal/brand-sites/vchy/apac/vn-vichy/hero-slider-new/serum-collagen-16-hero-slider.jpg?rev=d678bf870f7e4aef80c9eaa08d2d9bc4&cx=0.25&cy=0.31&cw=1640&ch=690&hash=8710B70E789C0C7F04CBE2B82425C51B",
+  "position": "hero",
+  "link_url": "/thuong-hieu/vichy",
+  "cta_label": "Xem Vichy",
+  "text_in_image": false,
+  "starts_at": "2026-12-03 01:16:01",
+  "sort_order": 20
+ },
+ {
+  "title": "Chăm sóc da cùng Bioderma",
+  "subtitle": "Khám phá các dòng làm sạch và dưỡng da của Bioderma.",
+  "image": "images/banners/hero-bioderma-sebium.png",
+  "image_url": "https://www.bioderma.com.vn/sites/vn/files/styles/ultrawide_homepage_slider/public/Resize%20KV%20for%20web_Desktop%20%203750%20x%201667%20.png?h=dbdb38a7&itok=wX2MRVkq",
+  "position": "hero",
+  "link_url": "/thuong-hieu/bioderma",
+  "cta_label": "Xem Bioderma",
+  "text_in_image": true,
+  "starts_at": "2026-12-03 01:16:01",
+  "sort_order": 30
+ },
+ {
+  "title": "Bảng màu son 3CE",
+  "subtitle": "Khám phá các sắc son và lớp hoàn thiện.",
+  "image": "images/banners/side-bang-mau-son.jpg",
+  "image_url": "https://www.3cecosmetics.com/-/media/project/loreal/brand-sites/tce/apac/int/en-image-assets/homepage/lip-fog/carousel-banner/main_carousel-banner_lip-fog.jpg?rev=d29362dbc2704695a4cfc3123c94ec84&cx=0.31&cy=0.51&cw=1920&ch=960&hash=EED65ED640287186F00DE345E7417E17",
+  "position": "side",
+  "link_url": "/danh-muc/son-moi",
+  "cta_label": "Xem son môi",
+  "text_in_image": true,
+  "starts_at": "2026-12-03 01:16:01",
+  "sort_order": 10
+ },
+ {
+  "title": "Các bước chăm sóc tóc",
+  "subtitle": "Tìm dầu gội, dầu xả và sản phẩm dưỡng phù hợp.",
+  "image": "images/banners/side-duong-toc.jpg",
+  "image_url": "https://www.loreal.com/-/media/project/loreal/brand-sites/corp/master/lcorp/4-brands/professional-products/kerastase/2025/kerastase-brand-image-2026.jpg?rev=564ef896b6b54455a28f9d226662931b&la=en&h=700&w=1200&hash=724185F59B2E782CD9039B2DA53E68BC",
+  "position": "side",
+  "link_url": "/danh-muc/cham-soc-toc",
+  "cta_label": "Xem chăm sóc tóc",
+  "text_in_image": false,
+  "starts_at": "2026-12-03 01:16:01",
+  "sort_order": 20
+ },
+ {
+  "title": "Khám phá bảng màu mắt 3CE",
+  "subtitle": "Tìm sắc lì, satin và nhũ cho từng kiểu trang điểm.",
+  "image": "images/banners/event-sac-mat-3ce.jpg",
+  "image_url": "https://www.3cecosmetics.com/-/media/project/loreal/brand-sites/tce/apac/int/en-image-assets/homepage/multi-eye-color-palette-the-textile/main_carousel-banner_multi.jpg?rev=a0924e5776254596b5bc5dc0806fcdb9&cx=0.27&cy=0.47&cw=1920&ch=960&hash=070A6C40AC70939CAAF6238957F30496",
+  "position": "event",
+  "link_url": "/danh-muc/phan-mat",
+  "cta_label": "Xem phấn mắt",
+  "text_in_image": true,
+  "starts_at": "2026-12-03 01:16:01",
+  "sort_order": 10
+ },
+ {
+  "title": "Dưỡng ẩm cùng Hada Labo",
+  "subtitle": "Khám phá các bước dưỡng da của hãng.",
+  "image": "images/banners/event-duong-am-hada-labo.jpg",
+  "image_url": "https://www.hadalabo.com.sg/wp-content/uploads/2025/09/Hada-Labo-Web-Banner-Collection-8.SHA_W1920px-x-H720px_V1-1.jpg",
+  "position": "event",
+  "link_url": "/thuong-hieu/hada-labo",
+  "cta_label": "Xem Hada Labo",
+  "text_in_image": true,
+  "starts_at": "2026-12-03 01:16:01",
+  "sort_order": 20
+ },
+ {
+  "title": "ANESSA",
+  "subtitle": "Tìm hiểu các dòng chống nắng của ANESSA.",
+  "image": "images/banners/brand-anessa.png",
+  "image_url": "https://www.anessa.vn/storage/tone-up-779x1170-1.png",
+  "position": "brand",
+  "link_url": "/thuong-hieu/anessa",
+  "cta_label": "Xem thương hiệu",
+  "text_in_image": true,
+  "starts_at": "2026-12-03 01:16:01",
+  "sort_order": 10
+ },
+ {
+  "title": "10 ngày ưu đãi Lumière",
+  "subtitle": "Xem mã giảm giá theo giá trị đơn hàng.",
+  "image": "images/banners/campaign-uu-dai-lumiere.jpg",
+  "image_url": "https://image.cocoonvietnam.com/uploads/bg_brand_cf39014_2_9e67c4813e.jpg",
+  "position": "campaign",
+  "link_url": "/khuyen-mai",
+  "cta_label": "Xem mã giảm",
+  "text_in_image": false,
+  "starts_at": "2026-12-03 01:16:01",
+  "sort_order": 10,
+  "ends_at": "2026-12-13 01:16:01"
+ }
+]

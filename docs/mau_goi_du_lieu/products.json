@@ -1,0 +1,95 @@
+[
+ {
+  "slug": "serum-vitamin-c-ferulic-aurea",
+  "name": "Serum Vitamin C 15% + Ferulic Aurea Lab",
+  "brand_slug": "aurea-lab",
+  "category_slug": "serum",
+  "short_description": "Serum vitamin C 15% giúp da sáng đều màu sau 4 tuần.",
+  "description": "Đoạn mở đầu.\n\n## Điểm nổi bật\n- Vitamin C 15%\n- Kết cấu mỏng nhẹ",
+  "ingredients": "Aqua, Ascorbic Acid 15%, Ferulic Acid",
+  "usage_instructions": "Dùng buổi sáng, 3-4 giọt.",
+  "warnings": "Thử trên vùng da nhỏ trước.",
+  "texture": "Lỏng nhẹ",
+  "status": "active",
+  "is_featured": true,
+  "sold_count": 1520,
+  "attributes": {
+   "skin_type": [
+    "moi-loai-da"
+   ],
+   "concern": [
+    "tham-nam",
+    "xin-mau"
+   ],
+   "free_from": [
+    "paraben"
+   ]
+  },
+  "images": [
+   {
+    "file": "images/products/serum-vitamin-c-ferulic-aurea/01.jpg",
+    "alt": "Chai serum mặt trước",
+    "url": "https://www.example-brand.com/images/01.jpg"
+   },
+   {
+    "file": "images/products/serum-vitamin-c-ferulic-aurea/02.jpg",
+    "alt": "Kết cấu serum",
+    "url": "https://www.example-brand.com/images/02.jpg"
+   }
+  ],
+  "variants": [
+   {
+    "sku_code": "AUR-VC15-30",
+    "variant_name": "30ml",
+    "price": 389000,
+    "compare_at_price": 450000,
+    "stock": 80,
+    "is_default": true
+   }
+  ],
+  "source_url": "https://www.example-brand.com/vi/san-pham/serum-vitamin-c-ferulic-aurea"
+ },
+ {
+  "slug": "son-kem-li-cloud-aurea",
+  "name": "Son Kem Lì Cloud Aurea",
+  "brand_slug": "aurea-lab",
+  "category_slug": "son-moi",
+  "short_description": "Son kem lì mềm mịn, 2 màu.",
+  "description": "Son kem lì.",
+  "texture": "Kem lì",
+  "sold_count": 300,
+  "attributes": {
+   "concern": [
+    "trang-diem"
+   ]
+  },
+  "images": [
+   {
+    "file": "images/products/son-kem-li-cloud-aurea/01.png",
+    "url": "https://www.example-brand.com/images/01.png"
+   },
+   {
+    "file": "images/products/son-kem-li-cloud-aurea/02-hong-dat.png",
+    "url": "https://www.example-brand.com/images/02-hong-dat.png"
+   }
+  ],
+  "variants": [
+   {
+    "sku_code": "AUR-CLOUD-01",
+    "variant_name": "01 Đỏ Gạch",
+    "price": 199000,
+    "stock": 40,
+    "is_default": true
+   },
+   {
+    "sku_code": "AUR-CLOUD-02",
+    "variant_name": "02 Hồng Đất",
+    "price": 199000,
+    "compare_at_price": 239000,
+    "stock": 0,
+    "image": "images/products/son-kem-li-cloud-aurea/02-hong-dat.png"
+   }
+  ],
+  "source_url": "https://www.example-brand.com/vi/san-pham/son-kem-li-cloud-aurea"
+ }
+]

@@ -1,0 +1,1 @@
+[{"code": "AUREA15", "description": "Giảm 15% tối đa 60K cho đơn từ 300K", "type": "percent", "value": 15, "min_subtotal": 300000, "max_discount": 60000, "usage_limit": 500, "starts_at": "2026-12-01 00:00:00", "ends_at": "2027-01-31 23:59:59"}]

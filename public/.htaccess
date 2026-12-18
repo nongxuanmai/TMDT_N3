@@ -1,0 +1,25 @@
+Options -Indexes -MultiViews
+DirectoryIndex index.php
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    # Không dùng RewriteBase cố định => chạy được ở bất kỳ thư mục con nào
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^ index.php [QSA,L]
+</IfModule>
+<IfModule mod_mime.c>
+    AddType model/gltf-binary .glb
+    AddType image/svg+xml .svg
+    AddType font/woff2 .woff2
+    AddType text/javascript .js .mjs
+</IfModule>
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript application/json image/svg+xml model/gltf-binary
+</IfModule>
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType text/css "access plus 7 days"
+    ExpiresByType text/javascript "access plus 7 days"
+    ExpiresByType font/woff2 "access plus 30 days"
+    ExpiresByType model/gltf-binary "access plus 7 days"
+</IfModule>

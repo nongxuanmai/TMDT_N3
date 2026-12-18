@@ -1,0 +1,11 @@
+[
+ {
+  "slug": "aurea-lab",
+  "name": "Aurea Lab",
+  "origin": "Hàn Quốc",
+  "description": "Thương hiệu hư cấu chuyên serum vitamin.",
+  "logo": "images/brands/aurea-lab.png",
+  "is_featured": true,
+  "logo_url": "https://www.example-brand.com/logo.png"
+ }
+]

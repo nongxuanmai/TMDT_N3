@@ -1,0 +1,15 @@
+# LUMIERE BEAUTY - đặt dự án trong htdocs/beautyshop: chỉ cho phép truy cập thư mục public/.
+# .env, app/, config/, storage/, database/, vendor/... đều bị chặn.
+Options -Indexes
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^$ public/ [R=302,L]
+    RewriteRule ^public/ - [L]
+    RewriteRule ^ - [F,L]
+</IfModule>
+<IfModule !mod_rewrite.c>
+    Require all denied
+</IfModule>
+<FilesMatch "^(\.env.*|composer\.(json|lock)|.*\.(sql|log|md|bat|sh|py|mjs))$">
+    Require all denied
+</FilesMatch>

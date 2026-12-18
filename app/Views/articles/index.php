@@ -1,0 +1,15 @@
+<div class="container" style="margin-bottom:40px">
+  <nav class="breadcrumb" aria-label="Đường dẫn"><ol><li><a href="<?= e(url('/')) ?>">Trang chủ</a></li><li><span aria-current="page">Tạp chí làm đẹp</span></li></ol></nav>
+  <h1>Tạp chí làm đẹp</h1>
+  <?php if (!$items): ?><div class="empty">Chưa có bài viết.</div><?php endif; ?>
+  <div class="grid grid--3">
+    <?php foreach ($items as $a): ?>
+      <article class="acard">
+        <a href="<?= e(url('/bai-viet/' . $a['slug'])) ?>"><img src="<?= e(media($a['cover_image'])) ?>" alt="" loading="lazy"></a>
+        <div class="acard__body"><span class="badge badge--gold"><?= e($a['topic']) ?></span> <span class="small muted"><?= e(fmt_date($a['published_at'])) ?></span>
+          <h3><a href="<?= e(url('/bai-viet/' . $a['slug'])) ?>"><?= e($a['title']) ?></a></h3><p class="small muted"><?= e(str_limit($a['excerpt'], 140)) ?></p></div>
+      </article>
+    <?php endforeach; ?>
+  </div>
+  <?= App\Core\View::partial('partials/pagination', ['pager' => $pager]) ?>
+</div>

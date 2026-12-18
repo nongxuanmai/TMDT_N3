@@ -1,0 +1,107 @@
+[
+  {
+    "code": "LUMIBEAUTY10",
+    "type": "percent",
+    "value": 10,
+    "min_subtotal": 249000,
+    "usage_limit": 450,
+    "description": "Mã Lumière Beauty giảm 10% (tối đa 50.000 ₫) cho đơn từ 249.000 ₫. Giới hạn 450 lượt.",
+    "starts_at": "2026-12-03 01:16:01",
+    "ends_at": "2026-12-13 01:16:01",
+    "max_discount": 50000
+  },
+  {
+    "code": "LUMISELECT12",
+    "type": "percent",
+    "value": 12,
+    "min_subtotal": 399000,
+    "usage_limit": 300,
+    "description": "Mã Lumière Beauty giảm 12% (tối đa 75.000 ₫) cho đơn từ 399.000 ₫. Giới hạn 300 lượt.",
+    "starts_at": "2026-12-03 01:16:01",
+    "ends_at": "2027-01-17 01:16:01",
+    "max_discount": 75000
+  },
+  {
+    "code": "LUMIROUTINE15",
+    "type": "percent",
+    "value": 15,
+    "min_subtotal": 549000,
+    "usage_limit": 230,
+    "description": "Mã Lumière Beauty giảm 15% (tối đa 105.000 ₫) cho đơn từ 549.000 ₫. Giới hạn 230 lượt.",
+    "starts_at": "2026-12-03 01:16:01",
+    "ends_at": "2027-01-17 01:16:01",
+    "max_discount": 105000
+  },
+  {
+    "code": "LUMIGLOW18",
+    "type": "percent",
+    "value": 18,
+    "min_subtotal": 749000,
+    "usage_limit": 140,
+    "description": "Mã Lumière Beauty giảm 18% (tối đa 150.000 ₫) cho đơn từ 749.000 ₫. Giới hạn 140 lượt.",
+    "starts_at": "2026-12-03 01:16:01",
+    "ends_at": "2027-01-17 01:16:01",
+    "max_discount": 150000
+  },
+  {
+    "code": "LUMICART20",
+    "type": "percent",
+    "value": 20,
+    "min_subtotal": 999000,
+    "usage_limit": 75,
+    "description": "Mã Lumière Beauty giảm 20% (tối đa 220.000 ₫) cho đơn từ 999.000 ₫. Giới hạn 75 lượt.",
+    "starts_at": "2026-12-03 01:16:01",
+    "ends_at": "2027-01-17 01:16:01",
+    "max_discount": 220000
+  },
+  {
+    "code": "LUMIOFF25K",
+    "type": "fixed",
+    "value": 25000,
+    "min_subtotal": 199000,
+    "usage_limit": 520,
+    "description": "Mã Lumière Beauty giảm 25.000 ₫ cho đơn từ 199.000 ₫. Giới hạn 520 lượt.",
+    "starts_at": "2026-12-03 01:16:01",
+    "ends_at": "2027-01-17 01:16:01"
+  },
+  {
+    "code": "LUMIOFF45K",
+    "type": "fixed",
+    "value": 45000,
+    "min_subtotal": 349000,
+    "usage_limit": 375,
+    "description": "Mã Lumière Beauty giảm 45.000 ₫ cho đơn từ 349.000 ₫. Giới hạn 375 lượt.",
+    "starts_at": "2026-12-03 01:16:01",
+    "ends_at": "2027-01-17 01:16:01"
+  },
+  {
+    "code": "LUMIOFF65K",
+    "type": "fixed",
+    "value": 65000,
+    "min_subtotal": 499000,
+    "usage_limit": 250,
+    "description": "Mã Lumière Beauty giảm 65.000 ₫ cho đơn từ 499.000 ₫. Giới hạn 250 lượt.",
+    "starts_at": "2026-12-03 01:16:01",
+    "ends_at": "2027-01-17 01:16:01"
+  },
+  {
+    "code": "LUMIOFF95K",
+    "type": "fixed",
+    "value": 95000,
+    "min_subtotal": 749000,
+    "usage_limit": 160,
+    "description": "Mã Lumière Beauty giảm 95.000 ₫ cho đơn từ 749.000 ₫. Giới hạn 160 lượt.",
+    "starts_at": "2026-12-03 01:16:01",
+    "ends_at": "2027-01-17 01:16:01"
+  },
+  {
+    "code": "LUMIOFF130K",
+    "type": "fixed",
+    "value": 130000,
+    "min_subtotal": 999000,
+    "usage_limit": 90,
+    "description": "Mã Lumière Beauty giảm 130.000 ₫ cho đơn từ 999.000 ₫. Giới hạn 90 lượt.",
+    "starts_at": "2026-12-03 01:16:01",
+    "ends_at": "2027-01-17 01:16:01"
+  }
+]

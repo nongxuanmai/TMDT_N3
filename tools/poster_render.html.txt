@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><body style="margin:0;background:transparent">
+<div id="v" class="viewer3d" data-mode="detail" data-yaw="-20" data-pitch="6" data-zoom="1" style="position:relative;width:800px;height:800px"><div class="viewer3d__status"></div></div>
+<script type="module">
+import { mount } from './assets/js/viewer3d.js';
+const el = document.getElementById('v');
+el.dataset.model = 'models/' + new URLSearchParams(location.search).get('m') + '.glb';
+el.addEventListener('viewer:ready', () => setTimeout(() => document.title = 'READY', 600));
+mount(el);
+</script>

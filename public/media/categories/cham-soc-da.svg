@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+<defs><radialGradient id="g" cx="50%" cy="35%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f9e6df"/></radialGradient></defs>
+<rect width="300" height="300" rx="150" fill="url(#g)"/>
+<circle cx="150" cy="140" r="60" fill="#f2c9b8" opacity="0.85"/><circle cx="130" cy="120" r="18" fill="#ffffff" opacity="0.5"/>
+<text x="150" y="252" text-anchor="middle" font-family="'Be Vietnam Pro','Segoe UI',Arial,sans-serif" font-size="22" font-weight="600" fill="#4a2633">Chăm sóc da</text></svg>

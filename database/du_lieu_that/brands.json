@@ -1,0 +1,272 @@
+[
+  {
+    "slug": "cocoon",
+    "name": "Cocoon",
+    "origin": "Việt Nam",
+    "description": "Cocoon phát triển sản phẩm chăm sóc da, tóc và cơ thể từ các nguyên liệu quen thuộc tại Việt Nam. Các dòng của hãng có bí đao, cà phê Đắk Lắk, sen Hậu Giang và bồ kết.",
+    "logo": "images/brands/cocoon.jpg",
+    "logo_url": "https://media.hcdn.vn/brand/1593168007the-coc_img_200x100_de8a51_fit_center.jpg",
+    "is_featured": true
+  },
+  {
+    "slug": "co-mem",
+    "name": "Cỏ Mềm",
+    "origin": "Việt Nam",
+    "description": "Cỏ Mềm là thương hiệu mỹ phẩm Việt Nam có các dòng dưỡng môi, chăm sóc da, chăm sóc tóc và trang điểm. Danh mục của hãng có nhiều sản phẩm lấy cảm hứng từ thảo mộc và nguyên liệu trong nước.",
+    "logo": "images/brands/co-mem.jpg",
+    "logo_url": "https://media.hcdn.vn/hsk/brandcomemhomelab-logo1736500354.jpg",
+    "is_featured": false
+  },
+  {
+    "slug": "innisfree",
+    "name": "innisfree",
+    "origin": "Hàn Quốc",
+    "description": "innisfree phát triển các dòng chăm sóc da và trang điểm. Trà xanh, đất sét và các nguyên liệu gắn với đảo Jeju xuất hiện trong nhiều bộ sưu tập của hãng.",
+    "logo": "images/brands/innisfree.png",
+    "logo_url": "https://prd-en-int.apgroup.com/int/en/resource/images/global-network/brand-innisfree.png",
+    "is_featured": false
+  },
+  {
+    "slug": "skin1004",
+    "name": "SKIN1004",
+    "origin": "Hàn Quốc",
+    "description": "SKIN1004 phát triển các dòng chăm sóc da gắn với chiết xuất rau má Madagascar. Danh mục gồm các bước từ làm sạch, dưỡng ẩm đến chống nắng.",
+    "logo": "images/brands/skin1004.png",
+    "logo_url": "https://www.skin1004.com/cdn/shop/files/logo_3ce60e3c-e671-45a3-b6b2-1c7f4cd826e5.png?v=1738772075",
+    "is_featured": true
+  },
+  {
+    "slug": "cosrx",
+    "name": "COSRX",
+    "origin": "Hàn Quốc",
+    "description": "COSRX tập trung vào sản phẩm chăm sóc da, với các dòng dành cho làm sạch, dưỡng ẩm và chăm sóc bề mặt da. Hãng có cả tinh chất, toner, kem dưỡng và miếng dán chăm sóc da.",
+    "logo": "images/brands/cosrx.png",
+    "logo_url": "https://www.cosrx.com/cdn/shop/files/COSRX_150x.png?v=1658313147",
+    "is_featured": false
+  },
+  {
+    "slug": "beauty-of-joseon",
+    "name": "Beauty of Joseon",
+    "origin": "Hàn Quốc",
+    "description": "Beauty of Joseon kết hợp cảm hứng từ nguyên liệu chăm sóc da truyền thống Hàn Quốc với các dạng sản phẩm hiện đại. Danh mục nổi bật có tinh chất, kem dưỡng và kem chống nắng.",
+    "logo": "images/brands/beauty-of-joseon.png",
+    "logo_url": "https://beautyofjoseon.com/cdn/shop/files/boj-logo-text-default.png?v=1765267757&width=480",
+    "is_featured": false
+  },
+  {
+    "slug": "romand",
+    "name": "rom&nd",
+    "origin": "Hàn Quốc",
+    "description": "rom&nd là thương hiệu trang điểm với các bộ sưu tập son, phấn mắt, má hồng và sản phẩm tạo lớp nền. Các dòng son có nhiều lựa chọn sắc độ và lớp hoàn thiện.",
+    "logo": "images/brands/romand.png",
+    "logo_url": "https://cafe24.poxo.com/ec01/romand/p1p7L96QYgpvk7KwZPVnPxHZBOmMvXUWb65TR2KsIk2EZav878CBKOBop+Xz3zonZAqKHLlNSShVLAm+I+h7GQ==/_/design/en/57741d2025560d44dd4aa3628d8753a4_en.png",
+    "is_featured": true
+  },
+  {
+    "slug": "3ce",
+    "name": "3CE",
+    "origin": "Hàn Quốc",
+    "description": "3CE ra đời từ Stylenanda tại Seoul và tập trung vào trang điểm. Hãng phát triển son, phấn mắt, má hồng và các bộ sưu tập màu theo từng mùa.",
+    "logo": "images/brands/3ce.png",
+    "logo_url": "https://www.3cecosmetics.com/-/media/project/loreal/brand-sites/tce/apac/int/3ce-favicon.png?rev=9eee4a519732405ebc252f923ff86412",
+    "is_featured": false
+  },
+  {
+    "slug": "clio",
+    "name": "CLIO",
+    "origin": "Hàn Quốc",
+    "description": "CLIO phát triển các dòng trang điểm mắt, môi và nền. Mascara, bảng phấn mắt và cushion là những nhóm sản phẩm có nhiều phiên bản trong danh mục.",
+    "logo": "images/brands/clio.png",
+    "logo_url": "https://cliocosmetic.com/public/images/logo/clio.png",
+    "is_featured": true
+  },
+  {
+    "slug": "mise-en-scene",
+    "name": "mise en scène",
+    "origin": "Hàn Quốc",
+    "description": "mise en scène là thương hiệu chăm sóc tóc của Amorepacific. Danh mục có dầu gội, dầu xả và các sản phẩm dưỡng tóc, trong đó có dòng Perfect Serum.",
+    "logo": "images/brands/mise-en-scene.png",
+    "logo_url": "https://www.apgroup.com/int/en/brands/__icsFiles/afieldfile/2025/08/21/Gamma_bi_mise_en_scene_250821_1.png",
+    "is_featured": false
+  },
+  {
+    "slug": "senka",
+    "name": "SENKA",
+    "origin": "Nhật Bản",
+    "description": "SENKA tập trung vào bước làm sạch da với các dòng sữa rửa mặt và tẩy trang. Perfect Whip là một trong những dòng tạo bọt của hãng.",
+    "logo": "images/brands/senka.png",
+    "logo_url": "https://www.finetoday.com/en/uploadimages/senka_logo.png",
+    "is_featured": false
+  },
+  {
+    "slug": "hada-labo",
+    "name": "Hada Labo",
+    "origin": "Nhật Bản",
+    "description": "Hada Labo là thương hiệu chăm sóc da của Rohto. Danh mục tại Việt Nam có nước dưỡng, serum, sữa rửa mặt và các sản phẩm dưỡng ẩm theo từng nhu cầu da.",
+    "logo": "images/brands/hada-labo.png",
+    "logo_url": "https://www.hadalabo.com.sg/wp-content/uploads/2025/07/logo-2.png",
+    "is_featured": false
+  },
+  {
+    "slug": "anessa",
+    "name": "ANESSA",
+    "origin": "Nhật Bản",
+    "description": "ANESSA là thương hiệu chống nắng của Shiseido. Hãng có nhiều dạng kết cấu và phiên bản dành cho các nhu cầu sử dụng khác nhau.",
+    "logo": "images/brands/anessa.png",
+    "logo_url": "https://www.anessa.vn/storage/an-logo-01.png",
+    "is_featured": true
+  },
+  {
+    "slug": "biore",
+    "name": "Bioré",
+    "origin": "Nhật Bản",
+    "description": "Bioré là thương hiệu chăm sóc cá nhân của Kao. Các dòng quen thuộc tại Việt Nam có sữa rửa mặt, sản phẩm tẩy trang và chống nắng.",
+    "logo": "images/brands/biore.png",
+    "logo_url": "https://delivery-p179456-e1885092.adobeaemcloud.com/adobe/assets/urn:aaid:aem:a9b0ddda-7f8f-49e0-aad8-7d727e8a4e41/as/logo.png?auto-format=false",
+    "is_featured": false
+  },
+  {
+    "slug": "tsubaki",
+    "name": "TSUBAKI",
+    "origin": "Nhật Bản",
+    "description": "TSUBAKI phát triển các dòng dầu gội, dầu xả và chăm sóc tóc dựa trên cảm hứng từ hoa trà Nhật Bản. Hãng có các bộ sản phẩm theo nhu cầu dưỡng và tạo độ bóng cho tóc.",
+    "logo": "images/brands/tsubaki.png",
+    "logo_url": "https://www.finetoday.com/en/uploadimages/tsubaki_logo.png",
+    "is_featured": false
+  },
+  {
+    "slug": "la-roche-posay",
+    "name": "La Roche-Posay",
+    "origin": "Pháp",
+    "description": "La Roche-Posay có các dòng làm sạch, dưỡng da và chống nắng. Effaclar, Toleriane, Cicaplast và Anthelios là các dòng phục vụ những nhu cầu khác nhau.",
+    "logo": "images/brands/la-roche-posay.png",
+    "logo_url": "https://www.larocheposay.vn/-/media/project/loreal/brand-sites/lrp/apac/vn/homepage/larocheposay-logo.png",
+    "is_featured": true
+  },
+  {
+    "slug": "bioderma",
+    "name": "Bioderma",
+    "origin": "Pháp",
+    "description": "Bioderma là thương hiệu chăm sóc da thuộc NAOS. Danh mục có các dòng Sensibio, Sébium và Atoderm, với nhiều sản phẩm làm sạch và dưỡng ẩm.",
+    "logo": "images/brands/bioderma.jpg",
+    "logo_url": "https://media.hcdn.vn/hsk/brandbiodermai-logo-400x2001745296534_img_200x100_de8a51_fit_center.jpg",
+    "is_featured": true
+  },
+  {
+    "slug": "vichy",
+    "name": "Vichy",
+    "origin": "Pháp",
+    "description": "Vichy phát triển sản phẩm chăm sóc da và tóc, với các dòng như Minéral 89, Liftactiv, Capital Soleil và Dercos. Danh mục trải từ dưỡng da đến chống nắng và chăm sóc da đầu.",
+    "logo": "images/brands/vichy.png",
+    "logo_url": "https://www.vichy.com.vn/-/media/project/loreal/brand-sites/vchy/shared/baseline/emails/logovichy2x.png",
+    "is_featured": false
+  },
+  {
+    "slug": "avene",
+    "name": "Eau Thermale Avène",
+    "origin": "Pháp",
+    "description": "Eau Thermale Avène thuộc Pierre Fabre và có các dòng chăm sóc da gắn với nước khoáng Avène. Hãng có nước xịt khoáng, sản phẩm làm sạch, dưỡng da và chống nắng.",
+    "logo": "images/brands/avene.png",
+    "logo_url": "https://www.eau-thermale-avene.fr/var/dfp/storage/images/6/5/4/0/456-207-fre-FR/AVENE_LOGO_140x57.png",
+    "is_featured": false
+  },
+  {
+    "slug": "loreal-paris",
+    "name": "L’Oréal Paris",
+    "origin": "Pháp",
+    "description": "L’Oréal Paris có các dòng trang điểm, chăm sóc da và chăm sóc tóc. Danh mục tại Việt Nam gồm cả sản phẩm dùng hằng ngày và các bộ chăm sóc theo nhu cầu.",
+    "logo": "images/brands/loreal-paris.jpg",
+    "logo_url": "https://media.hcdn.vn/brand/1625111472loreal_img_200x100_de8a51_fit_center.jpg",
+    "is_featured": false
+  },
+  {
+    "slug": "kerastase",
+    "name": "Kérastase",
+    "origin": "Pháp",
+    "description": "Kérastase là thương hiệu chăm sóc tóc chuyên nghiệp ra đời tại Paris. Hãng phát triển dầu gội, dầu xả, mặt nạ và dầu dưỡng theo từng nhu cầu của tóc.",
+    "logo": "images/brands/kerastase.png",
+    "logo_url": "https://www.kerastase-usa.com/on/demandware.static/Sites-kerastase-us-Site/-/default/dwbda0b7f0/images/app/homescreen192.png",
+    "is_featured": false
+  },
+  {
+    "slug": "cerave",
+    "name": "CeraVe",
+    "origin": "Mỹ",
+    "description": "CeraVe phát triển sản phẩm làm sạch và dưỡng ẩm có ceramide. Danh mục có những lựa chọn cho mặt và cơ thể với nhiều dạng kết cấu.",
+    "logo": "images/brands/cerave.png",
+    "logo_url": "https://www.loreal.com/-/media/project/loreal/brand-sites/corp/master/lcorp/7-local-country-folder/vietnam/brands-logo/loreal0097231.png?la=vi-VN&h=96&w=270&rev=5d732cb22e09447f83316e9aeb64176f&hash=2D16F89A75E9E493ECB501003F6112B5",
+    "is_featured": true
+  },
+  {
+    "slug": "cetaphil",
+    "name": "Cetaphil",
+    "origin": "Mỹ",
+    "description": "Cetaphil phát triển các dòng làm sạch, dưỡng ẩm và chống nắng, trong đó có những lựa chọn hướng đến da nhạy cảm. Danh mục có sản phẩm cho mặt và cơ thể.",
+    "logo": "images/brands/cetaphil.png",
+    "logo_url": "https://www.cetaphil.com.vn/on/demandware.static/Sites-Galderma-VN-Site/-/default/dw5e8340e1/images/Cetaphil_Logo_285.png",
+    "is_featured": false
+  },
+  {
+    "slug": "maybelline",
+    "name": "Maybelline New York",
+    "origin": "Mỹ",
+    "description": "Maybelline New York là thương hiệu trang điểm với các dòng nền, son và trang điểm mắt. Fit Me và Lash Sensational là hai dòng có nhiều lựa chọn trong danh mục.",
+    "logo": "images/brands/maybelline.jpg",
+    "logo_url": "https://www.maybelline.com/-/media/project/loreal/brand-sites/mny/americas/us/global/seo-image/maybelline-logo.jpg?rev=5c1a69c210ee4a42a8ee84dc03620d90",
+    "is_featured": false
+  },
+  {
+    "slug": "neutrogena",
+    "name": "Neutrogena",
+    "origin": "Mỹ",
+    "description": "Neutrogena có các dòng làm sạch, dưỡng ẩm và chống nắng. Danh mục có những lựa chọn cho các bước chăm sóc da mặt và cơ thể.",
+    "logo": "images/brands/neutrogena.png",
+    "logo_url": "https://images.ctfassets.net/3zfcttr0ztpr/24ScDyecSqVlAxbYbBNTtV/2b7118f6618c06741814ca73909b98f2/footer-logo-sm.png?w=100",
+    "is_featured": false
+  },
+  {
+    "slug": "ogx",
+    "name": "OGX",
+    "origin": "Mỹ",
+    "description": "OGX tập trung vào chăm sóc tóc, với dầu gội, dầu xả và sản phẩm dưỡng không cần xả ở một số dòng. Mỗi dòng dùng bảng màu bao bì riêng để nhận diện.",
+    "logo": "images/brands/ogx.png",
+    "logo_url": "https://images.ctfassets.net/w62iilzqucuv/4S9cQCBCYSd6k4UQVP1kUI/b8a5942c0bbd33645a014b14aefca1b7/ogx-logo-centered.png?w=650",
+    "is_featured": false
+  },
+  {
+    "slug": "nivea",
+    "name": "NIVEA",
+    "origin": "Đức",
+    "description": "NIVEA là thương hiệu chăm sóc cá nhân thuộc Beiersdorf. Các nhóm sản phẩm tại Việt Nam gồm chăm sóc cơ thể, chăm sóc da mặt, chống nắng và khử mùi.",
+    "logo": "images/brands/nivea.png",
+    "logo_url": "https://img.nivea.com/-/media/niveax/icons/logos/brandmark_600x332.png?rx=1&ry=0&rw=598&rh=331&hash=ABF18454704B4190F047E3A6E9FBA17D",
+    "is_featured": false
+  },
+  {
+    "slug": "eucerin",
+    "name": "Eucerin",
+    "origin": "Đức",
+    "description": "Eucerin là thương hiệu chăm sóc da thuộc Beiersdorf. Hãng có các dòng làm sạch, dưỡng ẩm, chống nắng và chăm sóc theo nhu cầu của từng loại da.",
+    "logo": "images/brands/eucerin.png",
+    "logo_url": "https://www.beiersdorf.com/~/media/MAM/Beiersdorf-Press-Center/Company/Brand-Logos/3efaac596bcb47bfa394a9b0aa56bdf6/Original.png?download=true",
+    "is_featured": false
+  },
+  {
+    "slug": "cathy-doll",
+    "name": "Cathy Doll",
+    "origin": "Thái Lan",
+    "description": "Cathy Doll thuộc Karmarts và có các nhóm sản phẩm trang điểm, chăm sóc da và cơ thể. Tại Việt Nam có các dòng nền, phấn, chống nắng và dưỡng thể của hãng.",
+    "logo": "images/brands/cathy-doll.png",
+    "logo_url": "https://karmarts.sgp1.digitaloceanspaces.com/karmarts-prod/files/8ad3775477f3fd3235d228325e82c8c6.png",
+    "is_featured": false
+  },
+  {
+    "slug": "sukin",
+    "name": "Sukin",
+    "origin": "Úc",
+    "description": "Sukin là thương hiệu chăm sóc da và cơ thể của Úc. Danh mục có sản phẩm làm sạch, dưỡng ẩm và xịt dưỡng, trong đó có dòng Signature.",
+    "logo": "images/brands/sukin.png",
+    "logo_url": "https://sukinnaturals.com.au/cdn/shop/files/Sukin_logo_green_1_128x@2x.png?v=1724731304",
+    "is_featured": false
+  }
+]

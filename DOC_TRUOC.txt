@@ -1,0 +1,91 @@
+=====================================================================
+ LUMIERE BEAUTY - HƯỚNG DẪN CHẠY TRÊN XAMPP (WINDOWS)
+ Apache cổng 8088 · MySQL/MariaDB cổng 3307 · user root · mật khẩu rỗng
+ URL: http://localhost:8088/beautyshop/public/
+=====================================================================
+
+YÊU CẦU
+  - XAMPP có PHP >= 8.0 (chạy được trên XAMPP 8.0.x và các bản mới hơn 8.1 / 8.2 / 8.3), MariaDB/MySQL.
+  - Extension PHP cần bật trong C:\xampp\php\php.ini (bỏ dấu ; ở đầu dòng):
+        extension=pdo_mysql
+        extension=mbstring
+        extension=fileinfo
+        extension=openssl
+        extension=curl
+    (gd chỉ cần nếu chạy bộ test tests/run.php; website không bắt buộc.)
+  - Apache: mod_rewrite bật (XAMPP bật sẵn), AllowOverride All cho htdocs (XAMPP mặc định).
+  - KHÔNG cần Node.js, KHÔNG cần chạy composer: thư mục vendor/ và tài nguyên
+    frontend đã build (public/assets) có sẵn trong gói.
+
+BƯỚC 1 - Đặt mã nguồn
+  Giải nén/chép cả thư mục "beautyshop" vào:  C:\xampp\htdocs\beautyshop
+  (Phải có file C:\xampp\htdocs\beautyshop\public\index.php)
+
+BƯỚC 2 - Kiểm tra cổng trong XAMPP
+  - Apache cổng 8088:  C:\xampp\apache\conf\httpd.conf có "Listen 8088"
+  - MySQL cổng 3307:   C:\xampp\mysql\bin\my.ini có "port=3307" (ở cả [client] và [mysqld])
+  - Bật Apache + MySQL trong XAMPP Control Panel.
+
+BƯỚC 3 - Cài CSDL (tạo CSDL RIÊNG beautyshop_lumiere, không đụng CSDL bài cũ)
+  Mở Command Prompt (cmd):
+      cd C:\xampp\htdocs\beautyshop
+      C:\xampp\php\php.exe bin\install.php
+  Script sẽ:
+      - tạo file .env từ .env.example và sinh APP_KEY ngẫu nhiên,
+      - tạo CSDL beautyshop_lumiere (utf8mb4, InnoDB), tạo bảng, nạp dữ liệu demo,
+      - in ra danh sách tài khoản demo.
+  Muốn cài lại từ đầu (xóa dữ liệu của RIÊNG dự án này):
+      C:\xampp\php\php.exe bin\install.php --fresh
+  Nếu lỗi kết nối: kiểm tra DB_PORT=3307, DB_USERNAME=root, DB_PASSWORD= (rỗng) trong .env.
+
+BƯỚC 4 - Mở website
+  http://localhost:8088/beautyshop/public/
+  Trang quản trị: http://localhost:8088/beautyshop/public/admin
+  (Mở http://localhost:8088/beautyshop/ sẽ tự chuyển vào public/.)
+
+TÀI KHOẢN DEMO (chỉ cho môi trường phát triển) - mật khẩu chung: Demo@123456
+  Quản trị viên      admin@lumiere.local
+  NV danh mục        catalog@lumiere.local
+  NV đơn hàng        order@lumiere.local
+  Khách hàng         mai@example.com, huyen@example.com
+  Tài khoản bị khóa  locked@example.com (để thử chức năng khóa)
+  Tạo admin riêng (bắt buộc khi production):
+      C:\xampp\php\php.exe bin\create_admin.php ban@email.com "Họ Tên"
+
+THỬ NHANH CÁC CHỨC NĂNG CHÍNH
+  1. Trang chủ: banner 3D (kéo để xoay), khu trưng bày xoay theo cuộn, ưu đãi, thương hiệu.
+  2. Trang sản phẩm có mô hình 3D: Serum Niacinamide, Son Velvet Matte, Kem dưỡng Ceramide...
+  3. Đăng nhập mai@example.com → thêm giỏ → Thanh toán → chọn "Thanh toán trực tuyến"
+     → trang "Thanh toán giả lập — không phát sinh giao dịch thật" → chọn kết quả.
+  4. Nút "Tư vấn chọn mỹ phẩm" (góc phải): chạy ở "Chế độ gợi ý cơ bản" khi chưa có API key.
+  5. Đăng nhập admin → Đơn hàng → xem các lần thanh toán, sự kiện, đối soát.
+
+TÁC VỤ ĐỊNH KỲ (dọn giữ hàng quá hạn) - xem docs/VAN_HANH.md
+  Chạy tay:  C:\xampp\php\php.exe bin\cron.php
+  Tự động:   Task Scheduler chạy bin\cron.bat mỗi 5 phút.
+  (Website cũng tự chạy dọn nhẹ tối đa 1 lần/phút khi có người truy cập.)
+
+KIỂM THỬ TỰ ĐỘNG
+  C:\xampp\php\php.exe tests\run.php
+  C:\xampp\php\php.exe tests\run.php --http=http://localhost:8088/beautyshop/public
+  (Tạo CSDL riêng beautyshop_test; phần --http dùng CSDL dev - nên chạy install --fresh sau đó.)
+
+TÀI LIỆU KHÁC (thư mục docs/)
+  KIEN_TRUC.md      kiến trúc, trạng thái nghiệp vụ, chính sách tồn kho
+  CSDL.md           sơ đồ CSDL
+  PHAN_QUYEN.md     ma trận phân quyền
+  PHAN_CONG.md      phân công 5 thành viên
+  THANH_TOAN.md     mock → VNPAY sandbox → production, HTTPS/callback
+  AI.md             cấu hình AI thật
+  BLENDER_3D.md     xuất/thay mô hình GLB từ Blender
+  VAN_HANH.md       cron, mail SMTP, HTTPS, checklist production
+  BAO_CAO_KIEM_THU.md  kết quả kiểm thử, giới hạn, bước bên ngoài còn cần
+  KHAO_SAT.md       khảo sát website tham khảo
+
+LỖI THƯỜNG GẶP
+  - Trang trắng/500: xem storage\logs\app-YYYY-MM-DD.log; bật APP_DEBUG=true khi dev.
+  - 404 cho mọi trang trừ trang chủ: mod_rewrite chưa bật hoặc AllowOverride None.
+  - "Thiếu vendor/autoload.php": chép thiếu thư mục vendor (hoặc chạy composer install).
+  - Upload mô hình lớn bị lỗi: tăng upload_max_filesize và post_max_size (>= 20M) trong php.ini.
+  - Phiên đăng nhập mất sau khi thanh toán VNPAY trên localhost: dùng cùng host
+    (localhost) cho APP_URL và trình duyệt; không trộn 127.0.0.1 và localhost.

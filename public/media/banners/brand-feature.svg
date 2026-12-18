@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 760" width="400" height="760">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a2e4a"/><stop offset=".55" stop-color="#a8435f"/><stop offset="1" stop-color="#f2c3b4"/></linearGradient><linearGradient id="gold" x1="0" x2="1"><stop offset="0" stop-color="#a77d47"/><stop offset=".45" stop-color="#f1d7a7"/><stop offset="1" stop-color="#9a7040"/></linearGradient></defs>
+<rect width="400" height="760" fill="url(#bg)"/>
+<circle cx="340" cy="90" r="120" fill="#ffffff" opacity=".08"/>
+<circle cx="40" cy="700" r="160" fill="#ffffff" opacity=".12"/>
+<path d="M320 56 L323.5 66.5 L334 70 L323.5 73.5 L320 84 L316.5 73.5 L306 70 L316.5 66.5 Z" fill="#ffe3ae" opacity="0.9"/>
+<path d="M70 211 L72.25 217.75 L79 220 L72.25 222.25 L70 229 L67.75 222.25 L61 220 L67.75 217.75 Z" fill="#ffe3ae" opacity="0.9"/>
+<path d="M350 252 L352.0 258.0 L358 260 L352.0 262.0 L350 268 L348.0 262.0 L342 260 L348.0 258.0 Z" fill="#ffe3ae" opacity="0.9"/>
+<text x="40" y="96" font-family="'Be Vietnam Pro','Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" fill="#ffe3ae" letter-spacing="3">LUMIÈRE BEAUTY</text>
+<text x="40" y="150" font-family="'Playfair Display','Times New Roman',serif" font-weight="700" font-size="44" fill="#ffffff">Thương hiệu</text>
+<text x="40" y="200" font-family="'Playfair Display','Times New Roman',serif" font-weight="700" font-size="44" fill="#ffffff">nổi bật</text>
+<text x="40" y="240" font-family="'Be Vietnam Pro','Segoe UI',Arial,sans-serif" font-size="15" fill="#f6dfe6">Chính hãng · nguồn gốc rõ ràng</text>
+<rect x="40" y="300" width="320" height="44" rx="22" fill="#ffffff" opacity="0.95"/><text x="200" y="328" text-anchor="middle" font-family="'Playfair Display','Times New Roman',serif" font-weight="700" font-size="18" fill="#4a2633" letter-spacing="2">LUMIÈRE LAB</text>
+<rect x="40" y="358" width="320" height="44" rx="22" fill="#ffffff" opacity="0.8"/><text x="200" y="386" text-anchor="middle" font-family="'Playfair Display','Times New Roman',serif" font-weight="700" font-size="18" fill="#4a2633" letter-spacing="2">HẠ MỘC</text>
+<rect x="40" y="416" width="320" height="44" rx="22" fill="#ffffff" opacity="0.95"/><text x="200" y="444" text-anchor="middle" font-family="'Playfair Display','Times New Roman',serif" font-weight="700" font-size="18" fill="#4a2633" letter-spacing="2">SEOUL DEW</text>
+<rect x="40" y="474" width="320" height="44" rx="22" fill="#ffffff" opacity="0.8"/><text x="200" y="502" text-anchor="middle" font-family="'Playfair Display','Times New Roman',serif" font-weight="700" font-size="18" fill="#4a2633" letter-spacing="2">KIYOMI</text>
+<rect x="40" y="532" width="320" height="44" rx="22" fill="#ffffff" opacity="0.95"/><text x="200" y="560" text-anchor="middle" font-family="'Playfair Display','Times New Roman',serif" font-weight="700" font-size="18" fill="#4a2633" letter-spacing="2">DERMACALM</text>
+<rect x="40" y="590" width="320" height="44" rx="22" fill="#ffffff" opacity="0.8"/><text x="200" y="618" text-anchor="middle" font-family="'Playfair Display','Times New Roman',serif" font-weight="700" font-size="18" fill="#4a2633" letter-spacing="2">ROSÉ ATELIER</text>
+<rect x="40" y="660" width="200" height="46" rx="23" fill="#ffffff"/>
+<text x="140" y="689" text-anchor="middle" font-family="'Be Vietnam Pro','Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" fill="#7a2e4a">Khám phá ngay →</text>
+</svg>

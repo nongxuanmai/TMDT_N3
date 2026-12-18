@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 280" width="600" height="280">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff4dc"/><stop offset="1" stop-color="#f6c983"/></linearGradient><linearGradient id="gold" x1="0" x2="1"><stop offset="0" stop-color="#a77d47"/><stop offset=".45" stop-color="#f1d7a7"/><stop offset="1" stop-color="#9a7040"/></linearGradient></defs>
+<rect width="600" height="280" fill="url(#bg)"/>
+<circle cx="470" cy="150" r="130" fill="#ffffff" opacity=".28"/>
+<circle cx="470" cy="150" r="90" fill="#ffffff" opacity=".25"/>
+<g transform="translate(400,34) scale(0.9)">
+<path d="M10 0 H110 L100 200 Q60 214 20 200 Z" fill="#ffffff"/>
+<path d="M10 0 H110 L100 200 Q60 214 20 200 Z" fill="#f0b962" opacity=".35"/>
+<rect x="30" y="200" width="60" height="46" rx="8" fill="#f0b962"/>
+<text x="60" y="80" text-anchor="middle" font-family="'Playfair Display','Times New Roman',serif" font-weight="700" font-size="22" fill="#4a2633">SUN</text>
+<text x="60" y="108" text-anchor="middle" font-family="'Be Vietnam Pro','Segoe UI',Arial,sans-serif" font-weight="700" font-size="15" fill="#c0392b">SPF50</text>
+<rect x="18" y="6" width="10" height="190" rx="5" fill="#ffffff" opacity=".5"/></g><g transform="translate(480,60) scale(0.75)">
+<path d="M10 0 H110 L100 200 Q60 214 20 200 Z" fill="#ffffff"/>
+<path d="M10 0 H110 L100 200 Q60 214 20 200 Z" fill="#8fc1e3" opacity=".35"/>
+<rect x="30" y="200" width="60" height="46" rx="8" fill="#8fc1e3"/>
+<text x="60" y="80" text-anchor="middle" font-family="'Playfair Display','Times New Roman',serif" font-weight="700" font-size="22" fill="#4a2633">AQUA</text>
+<text x="60" y="108" text-anchor="middle" font-family="'Be Vietnam Pro','Segoe UI',Arial,sans-serif" font-weight="700" font-size="15" fill="#c0392b">SPF50</text>
+<rect x="18" y="6" width="10" height="190" rx="5" fill="#ffffff" opacity=".5"/></g>
+<path d="M330 40 L332.5 47.5 L340 50 L332.5 52.5 L330 60 L327.5 52.5 L320 50 L327.5 47.5 Z" fill="#ffffff" opacity="0.8"/>
+<path d="M560 52 L562.0 58.0 L568 60 L562.0 62.0 L560 68 L558.0 62.0 L552 60 L558.0 58.0 Z" fill="#ffffff" opacity="0.8"/>
+<path d="M380 223 L381.75 228.25 L387 230 L381.75 231.75 L380 237 L378.25 231.75 L373 230 L378.25 228.25 Z" fill="#ffffff" opacity="0.8"/>
+<rect x="36" y="40" width="116" height="26" rx="13" fill="#7a2e4a"/>
+<text x="49" y="58" font-family="'Be Vietnam Pro','Segoe UI',Arial,sans-serif" font-size="13" font-weight="700" fill="#ffe3ae" letter-spacing="1">MÙA LỄ HỘI</text>
+<text x="36" y="118" font-family="'Playfair Display','Times New Roman',serif" font-weight="700" font-size="38" fill="#3d1f2b">Lá chắn chống nắng</text>
+<text x="38" y="150" font-family="'Be Vietnam Pro','Segoe UI',Arial,sans-serif" font-size="15" fill="#5b3a46">Chọn theo loại da</text>
+<text x="38" y="172" font-family="'Be Vietnam Pro','Segoe UI',Arial,sans-serif" font-size="15" fill="#5b3a46">SPF50 PA++++ mỗi ngày</text>
+<rect x="36" y="196" width="150" height="40" rx="20" fill="#7a2e4a"/>
+<text x="111" y="221" text-anchor="middle" font-family="'Be Vietnam Pro','Segoe UI',Arial,sans-serif" font-size="14" font-weight="700" fill="#ffffff">Xem ngay →</text>
+</svg>

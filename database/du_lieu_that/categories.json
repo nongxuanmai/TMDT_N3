@@ -1,0 +1,92 @@
+[
+  {
+    "slug": "tay-te-bao-chet",
+    "name": "Tẩy tế bào chết",
+    "parent_slug": "cham-soc-da",
+    "description": "Các bước tẩy tế bào chết dành cho da mặt, gồm dạng hạt, gel và sản phẩm dùng theo hướng dẫn riêng của hãng.",
+    "image": "images/categories/tay-te-bao-chet.jpg",
+    "image_url": "https://image.cocoonvietnam.com/uploads/Avatar_Website_Ca_phe_Dak_Lak_Lam_Sach_Da_Chet_Mat_150ml_ec5910e863.jpg",
+    "sort_order": 100,
+    "is_featured": true
+  },
+  {
+    "slug": "xit-khoang",
+    "name": "Xịt khoáng",
+    "parent_slug": "cham-soc-da",
+    "description": "Nước xịt khoáng và xịt dưỡng cho da mặt dạng sương.",
+    "image": "images/categories/xit-khoang.jpg",
+    "image_url": "https://sukinnaturals.com.au/cdn/shop/files/Signature_Hydrating_Mist_Toner_125ml_01_Product.jpg?v=1756356878",
+    "sort_order": 110,
+    "is_featured": true
+  },
+  {
+    "slug": "phan-mat",
+    "name": "Phấn mắt",
+    "parent_slug": "trang-diem",
+    "description": "Phấn mắt đơn và bảng phấn mắt với các màu lì, satin hoặc nhũ.",
+    "image": "images/categories/phan-mat.jpg",
+    "image_url": "https://www.3cecosmetics.com/-/media/project/loreal/brand-sites/tce/apac/int/en-image-assets/all-prouducts/eyes/eyeshadow/multi-eye-color-palette/auto-focus/low/multi-eye-color-palette_auto-focus_pdp_pck_1.jpg",
+    "sort_order": 120,
+    "is_featured": false
+  },
+  {
+    "slug": "mascara",
+    "name": "Mascara",
+    "parent_slug": "trang-diem",
+    "description": "Mascara tạo hiệu ứng làm dài, làm dày hoặc giữ độ cong cho mi.",
+    "image": "images/categories/mascara.jpg",
+    "image_url": "https://clubclio.shop/cdn/shop/files/killash_01_1_1200x.jpg?v=1792118595",
+    "sort_order": 130,
+    "is_featured": false
+  },
+  {
+    "slug": "ma-hong",
+    "name": "Má hồng",
+    "parent_slug": "trang-diem",
+    "description": "Má hồng dạng phấn, kem và lỏng, với nhiều sắc độ và lớp hoàn thiện.",
+    "image": "images/categories/ma-hong.jpg",
+    "image_url": "https://www.3cecosmetics.com/-/media/project/loreal/brand-sites/tce/apac/int/en-image-assets/all-prouducts/cheeks/blush/face-blush/m-gal-260722/city-mauve/face-blush-city-mauve_pdp_pck.jpg?rev=9326bb3d4c704b11ae3e575d00d051ef&cx=0.5&cy=0.51&cw=760&ch=960&hash=E04C9DBE2ACC3A02E049B3EC5B2A6B31",
+    "sort_order": 140,
+    "is_featured": false
+  },
+  {
+    "slug": "phan-phu",
+    "name": "Phấn phủ",
+    "parent_slug": "trang-diem",
+    "description": "Phấn phủ dạng bột hoặc dạng nén dùng ở bước hoàn thiện lớp nền.",
+    "image": "images/categories/phan-phu.jpg",
+    "image_url": "https://vn.innisfree.com/cdn/shop/files/1_bd54331d-2297-4f0d-80cc-068aa62ca388.jpg?v=1767336808",
+    "sort_order": 150,
+    "is_featured": true
+  },
+  {
+    "slug": "dau-duong-toc",
+    "name": "Dầu dưỡng tóc",
+    "parent_slug": "cham-soc-toc",
+    "description": "Dầu hoặc tinh chất dưỡng không cần xả, dùng theo hướng dẫn cho từng sản phẩm.",
+    "image": "images/categories/dau-duong-toc.jpg",
+    "image_url": "https://int.miseenscene.com/cdn/shop/files/04-perfect-serum-original-thumbnail-01.jpg?v=1791951711",
+    "sort_order": 160,
+    "is_featured": false
+  },
+  {
+    "slug": "chong-nang-co-the",
+    "name": "Chống nắng cơ thể",
+    "parent_slug": "cham-soc-co-the",
+    "description": "Sản phẩm chống nắng dùng cho cơ thể và sản phẩm dùng được cả cho mặt và cơ thể theo chỉ định trên bao bì.",
+    "image": "images/categories/chong-nang-co-the.png",
+    "image_url": "https://img.nivea.com/-/media/miscellaneous/media-center-items/4/b/4/238157-web_1010x1180_transparent_png.png",
+    "sort_order": 170,
+    "is_featured": false
+  },
+  {
+    "slug": "ke-mat",
+    "name": "Kẻ mắt",
+    "parent_slug": "trang-diem",
+    "description": "Chì, bút kẻ mắt nước và bút nhũ dùng để định hình hoặc tạo điểm nhấn cho mắt.",
+    "image": "images/categories/ke-mat.jpg",
+    "image_url": "https://cdn.hstatic.net/products/1000006063/imgi_15_sg-11134207-7rbmj-lprkgb3e3muef9_22b4fd8916a64df6a4e9b57d65c32ffa.jpeg",
+    "sort_order": 200,
+    "is_featured": false
+  }
+]

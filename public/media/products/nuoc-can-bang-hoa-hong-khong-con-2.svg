@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800"><defs>
+<radialGradient id="bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#fffdfb"/><stop offset="1" stop-color="#fbf3f5"/></radialGradient>
+<linearGradient id="body" x1="0" x2="1"><stop offset="0" stop-color="#c7afb4"/><stop offset="0.35" stop-color="#f6e0e4"/><stop offset="0.6" stop-color="#f3d6dc"/><stop offset="1" stop-color="#b6a0a5"/></linearGradient>
+<linearGradient id="gold" x1="0" x2="1"><stop offset="0" stop-color="#a77d47"/><stop offset="0.45" stop-color="#f1d7a7"/><stop offset="1" stop-color="#9a7040"/></linearGradient>
+<linearGradient id="white" x1="0" x2="1"><stop offset="0" stop-color="#e6e1dc"/><stop offset="0.4" stop-color="#ffffff"/><stop offset="1" stop-color="#d9d3cd"/></linearGradient>
+<linearGradient id="glass" x1="0" x2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="0.3" stop-color="#ffffff" stop-opacity="0.15"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.45"/></linearGradient>
+<filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#3a1f2a" flood-opacity="0.18"/></filter>
+</defs>
+<rect width="800" height="800" fill="url(#bg)"/>
+<ellipse cx="400" cy="690" rx="220" ry="26" fill="#3a1f2a" opacity="0.10"/>
+<g filter="url(#sh)"><rect x="290" y="300" width="220" height="370" rx="30" fill="url(#body)"/>
+<rect x="290" y="300" width="220" height="370" rx="30" fill="url(#glass)"/>
+<rect x="350" y="230" width="100" height="80" rx="10" fill="url(#white)"/>
+<g>
+<rect x="310.0" y="405.0" width="180" height="170" rx="6" fill="#fffaf4" opacity="0.94"/>
+<text x="400" y="459.4" text-anchor="middle" font-family="'Playfair Display','Times New Roman',serif" font-weight="700" font-size="20" fill="#4a2633" letter-spacing="2">HẠ MỘC</text>
+<line x1="374" x2="426" y1="479.8" y2="479.8" stroke="#c79a5b" stroke-width="2"/>
+<text x="400" y="510.4" text-anchor="middle" font-family="'Be Vietnam Pro','Segoe UI',Arial,sans-serif" font-size="12" fill="#4a2633">Nước cân bằng</text>
+<text x="400" y="539.3" text-anchor="middle" font-family="'Be Vietnam Pro','Segoe UI',Arial,sans-serif" font-size="12" fill="#4a2633">Hoa Hồng Không</text>
+</g></g><g opacity="0.9"><rect x="560" y="520" width="150" height="200" rx="16" fill="#ffffff" stroke="#c2abb0" stroke-width="2"/>
+<text x="635" y="575" text-anchor="middle" font-family="'Playfair Display','Times New Roman',serif" font-size="20" fill="#4a2633">HẠ MỘC</text>
+<text x="635" y="615" text-anchor="middle" font-family="'Be Vietnam Pro','Segoe UI',Arial,sans-serif" font-size="14" fill="#6b5560">Hộp sản phẩm</text>
+<rect x="590" y="640" width="90" height="8" rx="4" fill="#c79a5b"/></g><text x="40" y="760" font-family="'Be Vietnam Pro','Segoe UI',Arial,sans-serif" font-size="14" fill="#8a7680">Ảnh minh họa - thay bằng ảnh thật</text></svg>

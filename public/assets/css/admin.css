@@ -1,0 +1,50 @@
+/* LUMIERE BEAUTY - khu quản trị (dùng chung biến/nút từ app.css) */
+body.admin { background: #f6f2ef; }
+.admin-shell { display: grid; grid-template-columns: 250px minmax(0, 1fr); min-height: 100vh; }
+.admin-side { background: #2b1d22; color: #e9ddd7; padding: 18px 14px; position: sticky; top: 0; height: 100vh; overflow-y: auto; }
+.admin-side .brandmark { display: flex; align-items: center; gap: 10px; padding: 4px 8px 18px; color: #fff; font-family: var(--serif); font-size: 1.15rem; }
+.admin-side .brandmark img { height: 34px; filter: brightness(0) invert(1); }
+.admin-nav { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.admin-nav .label { font-size: .7rem; text-transform: uppercase; letter-spacing: 1.4px; color: #a99299; padding: 14px 10px 4px; }
+.admin-nav a { display: flex; align-items: center; gap: 10px; padding: 9px 12px; border-radius: 10px; color: #e9ddd7; font-size: .92rem; }
+.admin-nav a:hover { background: rgba(255,255,255,.07); color: #fff; }
+.admin-nav a[aria-current="page"] { background: var(--brand); color: #fff; }
+.admin-nav .count { margin-left: auto; background: var(--accent); color: #2b1d22; border-radius: 999px; font-size: .7rem; padding: 0 7px; font-weight: 700; }
+.admin-main { min-width: 0; }
+.admin-top { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 12px; padding: 12px 26px; background: rgba(255,255,255,.95); border-bottom: 1px solid var(--line); backdrop-filter: blur(6px); }
+.admin-top h1 { font-size: 1.3rem; margin: 0; }
+.admin-top .who { margin-left: auto; display: flex; align-items: center; gap: 10px; font-size: .88rem; }
+.admin-content { padding: 22px 26px 60px; }
+.admin-menu-btn { display: none; }
+.kpis { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 14px; margin-bottom: 20px; }
+.kpi { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; }
+.kpi span { color: var(--muted); font-size: .8rem; text-transform: uppercase; letter-spacing: .8px; }
+.kpi strong { display: block; font-size: 1.6rem; font-family: var(--serif); margin-top: 4px; }
+.kpi small { color: var(--muted); }
+.toolbar { display: flex; gap: 10px; flex-wrap: wrap; align-items: end; margin-bottom: 14px; }
+.toolbar .input, .toolbar select { width: auto; min-height: 40px; }
+.thumb { width: 46px; height: 46px; border-radius: 8px; object-fit: cover; background: var(--cream); }
+.admin-grid-2 { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 18px; align-items: start; }
+.inline-form { display: inline; }
+.table td .row { gap: 6px; }
+.table .num { text-align: right; white-space: nowrap; }
+.sku-table input, .sku-table select { min-height: 36px; padding: 6px 8px; border: 1px solid var(--line); border-radius: 8px; width: 100%; background: #fff; }
+.img-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 12px; }
+.img-tile { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: #fff; }
+.img-tile img { aspect-ratio: 1; object-fit: cover; width: 100%; }
+.img-tile .row { padding: 8px; justify-content: space-between; }
+.preview3d { height: 340px; border-radius: 16px; background: radial-gradient(circle at 50% 40%, #fff, #efdfd8); position: relative; }
+.checks-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 4px 12px; }
+.bar-chart { display: flex; align-items: flex-end; gap: 6px; height: 220px; padding: 10px 0; border-bottom: 1px solid var(--line); overflow-x: auto; }
+.bar-chart .bar { flex: 1 0 22px; background: linear-gradient(180deg, var(--accent), var(--brand)); border-radius: 6px 6px 0 0; position: relative; min-height: 2px; }
+.bar-chart .bar span { position: absolute; bottom: -22px; left: 50%; transform: translateX(-50%); font-size: .68rem; color: var(--muted); white-space: nowrap; }
+.json { font-family: ui-monospace, Consolas, monospace; font-size: .74rem; white-space: pre-wrap; word-break: break-all; max-height: 120px; overflow: auto; background: #faf6f3; padding: 6px 8px; border-radius: 6px; margin: 0; }
+@media (max-width: 960px) {
+  .admin-shell { grid-template-columns: 1fr; }
+  .admin-side { position: fixed; inset: 0 auto 0 0; width: 260px; z-index: 60; transform: translateX(-100%); transition: transform .25s; }
+  .admin-side.is-open { transform: none; box-shadow: 0 0 40px rgba(0,0,0,.4); }
+  .admin-menu-btn { display: inline-grid; }
+  .admin-grid-2 { grid-template-columns: 1fr; }
+  .admin-content { padding: 16px; }
+  .admin-top { padding: 10px 14px; }
+}
