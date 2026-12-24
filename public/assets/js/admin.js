@@ -3,9 +3,28 @@
   'use strict';
   const side = document.getElementById('admin-side');
   const btn = document.querySelector('[data-admin-menu]');
+  const closeBtn = document.querySelector('[data-admin-close]');
+  const backdrop = document.querySelector('[data-admin-backdrop]');
   if (btn && side) {
-    btn.addEventListener('click', () => { const o = side.classList.toggle('is-open'); btn.setAttribute('aria-expanded', o ? 'true' : 'false'); });
-    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') side.classList.remove('is-open'); });
+    const setOpen = (open) => {
+      side.classList.toggle('is-open', open);
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (backdrop) backdrop.hidden = !open;
+    };
+    btn.addEventListener('click', () => setOpen(!side.classList.contains('is-open')));
+    closeBtn && closeBtn.addEventListener('click', () => { setOpen(false); btn.focus(); });
+    backdrop && backdrop.addEventListener('click', () => setOpen(false));
+    document.addEventListener('click', (e) => {
+      if (side.classList.contains('is-open') && !side.contains(e.target) && !btn.contains(e.target)) {
+        setOpen(false);
+      }
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && side.classList.contains('is-open')) {
+        setOpen(false);
+        btn.focus();
+      }
+    });
   }
 
   // Xem trước GLB ngay trên trình duyệt (chưa upload) - dùng cùng trình xem 3D với website

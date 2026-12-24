@@ -4,7 +4,11 @@ body.admin { background: #f6f2ef; font-variant-numeric: tabular-nums; }
 body.admin h1, body.admin h2, body.admin h3 { font-family: var(--font); font-weight: 700; letter-spacing: -.01em; }
 .admin-shell { display: grid; grid-template-columns: 230px minmax(0, 1fr); width: 100%; max-width: 100%; min-height: 100vh; overflow-x: clip; }
 .admin-side { background: #2b1d22; color: #e9ddd7; padding: 18px 14px; position: sticky; top: 0; height: 100vh; overflow-y: auto; }
-.admin-side .brandmark { display: flex; align-items: center; gap: 10px; padding: 4px 8px 18px; color: #fff; font-family: var(--serif); font-size: 1.15rem; }
+.admin-side__head { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-bottom: 14px; }
+.admin-side .brandmark { display: flex; align-items: center; gap: 10px; padding: 4px 8px; color: #fff; font-family: var(--serif); font-size: 1.15rem; }
+.admin-side__close { display: none; color: #fff; border-color: rgba(255,255,255,.22); background: rgba(255,255,255,.08); flex-shrink: 0; }
+.admin-side__close:hover { background: rgba(255,255,255,.16); color: #fff; }
+.admin-backdrop { display: none; }
 .admin-side .brandmark img { height: 34px; filter: brightness(0) invert(1); }
 .admin-nav { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
 .admin-nav .label { font-size: .7rem; text-transform: uppercase; letter-spacing: 1.4px; color: #a99299; padding: 14px 10px 4px; }
@@ -35,14 +39,19 @@ body.admin h1, body.admin h2, body.admin h3 { font-family: var(--font); font-wei
 body.admin .table th, body.admin .table td { padding: 8px 8px; vertical-align: middle; font-size: .88rem; }
 .table td .row { gap: 6px; }
 .table .num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
-.sku-table th, .sku-table td { padding: 6px 5px; font-size: .84rem; }
-.sku-table input, .sku-table select { min-height: 36px; padding: 5px 7px; border: 1px solid var(--line); border-radius: 8px; width: 100%; background: #fff; font-variant-numeric: tabular-nums; }
-.sku-table td:nth-child(1) input { min-width: 88px; }
-.sku-table td:nth-child(2) input { min-width: 112px; }
-.sku-table td:nth-child(3) input, .sku-table td:nth-child(4) input { min-width: 84px; text-align: right; }
-.sku-table td:nth-child(5) input { min-width: 56px; text-align: right; }
-.sku-table td:nth-child(6) { text-align: center; white-space: nowrap; }
-.sku-table td:nth-child(7) select, .sku-table td:nth-child(8) select { min-width: 70px; }
+.sku-table th, .sku-table td { padding: 6px 4px; font-size: .82rem; }
+.sku-table th { white-space: normal; line-height: 1.25; }
+.sku-table input, .sku-table select { min-height: 34px; min-width: 0; padding: 5px 5px; border: 1px solid var(--line); border-radius: 8px; width: 100%; background: #fff; font-size: .82rem; font-variant-numeric: tabular-nums; }
+.sku-table td:nth-child(1) { min-width: 78px; }
+.sku-table td:nth-child(2) { min-width: 96px; }
+.sku-table td:nth-child(3), .sku-table td:nth-child(4) { min-width: 74px; }
+.sku-table td:nth-child(3) input, .sku-table td:nth-child(4) input { text-align: right; }
+.sku-table td:nth-child(5) { min-width: 52px; }
+.sku-table td:nth-child(5) input { text-align: right; }
+.sku-table td:nth-child(6) { text-align: center; white-space: nowrap; min-width: 44px; }
+.sku-table td:nth-child(7), .sku-table td:nth-child(8) { min-width: 60px; }
+.sku-table td:nth-child(9) { text-align: center; white-space: nowrap; min-width: 46px; }
+.sku-table td:nth-child(10) .btn--sm { padding: 5px 8px; font-size: .76rem; }
 .img-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 12px; }
 .img-tile { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: #fff; }
 .img-tile img { aspect-ratio: 1; object-fit: cover; width: 100%; }
@@ -67,6 +76,9 @@ body.admin .table th, body.admin .table td { padding: 8px 8px; vertical-align: m
   .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .admin-side { position: fixed; inset: 0 auto 0 0; width: 260px; z-index: 60; transform: translateX(-100%); transition: transform .25s; }
   .admin-side.is-open { transform: none; box-shadow: 0 0 40px rgba(0,0,0,.4); }
+  .admin-side__close { display: inline-grid; }
+  .admin-backdrop { display: block; position: fixed; inset: 0; z-index: 55; background: rgba(30, 14, 20, .45); }
+  .admin-backdrop[hidden] { display: none; }
   .admin-menu-btn { display: inline-grid; }
   .admin-content { padding: 16px; }
   .admin-top { padding: 10px 14px; }

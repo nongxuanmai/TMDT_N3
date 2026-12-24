@@ -23,7 +23,10 @@ $newContacts = can('contacts.manage') ? (int) App\Core\Database::value("SELECT C
 <a class="skip-link" href="#admin-main">Bỏ qua tới nội dung</a>
 <div class="admin-shell">
   <aside class="admin-side" id="admin-side" aria-label="Menu quản trị">
-    <a class="brandmark" href="<?= e(url('/admin')) ?>"><img src="<?= e(asset(config('brand.logo'))) ?>" alt="<?= e(config('brand.name')) ?>"></a>
+    <div class="admin-side__head">
+      <a class="brandmark" href="<?= e(url('/admin')) ?>"><img src="<?= e(asset(config('brand.logo'))) ?>" alt="<?= e(config('brand.name')) ?>"></a>
+      <button class="icon-btn admin-side__close" type="button" data-admin-close aria-label="Đóng menu"><?= icon('close') ?></button>
+    </div>
     <ul class="admin-nav">
       <li><a href="<?= e(url('/admin')) ?>" <?= $cur('/admin') ?>>Tổng quan</a></li>
       <?php if (can('catalog.manage')): ?>
@@ -55,6 +58,7 @@ $newContacts = can('contacts.manage') ? (int) App\Core\Database::value("SELECT C
       <li><a href="<?= e(url('/')) ?>" target="_blank" rel="noopener">Xem website ↗</a></li>
     </ul>
   </aside>
+  <div class="admin-backdrop" data-admin-backdrop hidden></div>
   <div class="admin-main">
     <header class="admin-top">
       <button class="icon-btn admin-menu-btn" type="button" aria-controls="admin-side" aria-expanded="false" data-admin-menu aria-label="Mở menu"><?= icon('menu') ?></button>

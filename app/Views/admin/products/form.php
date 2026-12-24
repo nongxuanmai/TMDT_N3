@@ -52,8 +52,8 @@ $action = $p ? url('/admin/products/' . $p['id']) : url('/admin/products');
     <tbody>
     <?php foreach (array_merge($skus, [null]) as $s): $fid = 'sku-' . ($s['id'] ?? 'new'); ?>
       <tr>
-        <td><input form="<?= $fid ?>" name="sku_code" required value="<?= e($s['sku_code'] ?? '') ?>" placeholder="<?= $s ? '' : 'Mã SKU mới' ?>" aria-label="Mã SKU"></td>
-        <td><input form="<?= $fid ?>" name="variant_name" value="<?= e($s['variant_name'] ?? '') ?>" placeholder="VD 50ml / Màu đỏ" aria-label="Tên biến thể"></td>
+        <td><input form="<?= $fid ?>" name="sku_code" size="1" required value="<?= e($s['sku_code'] ?? '') ?>" placeholder="<?= $s ? '' : 'Mã SKU mới' ?>" aria-label="Mã SKU"></td>
+        <td><input form="<?= $fid ?>" name="variant_name" size="1" value="<?= e($s['variant_name'] ?? '') ?>" placeholder="VD 50ml / Màu đỏ" aria-label="Tên biến thể"></td>
         <td><input form="<?= $fid ?>" name="price" type="number" min="1000" step="1000" required value="<?= e((string) ($s['price'] ?? '')) ?>" aria-label="Giá bán"></td>
         <td><input form="<?= $fid ?>" name="compare_at_price" type="number" min="0" step="1000" value="<?= e((string) ($s['compare_at_price'] ?? '')) ?>" aria-label="Giá trước giảm"></td>
         <td><input form="<?= $fid ?>" name="stock_on_hand" type="number" min="0" value="<?= (int) ($s['stock_on_hand'] ?? 0) ?>" aria-label="Tồn kho"></td>
