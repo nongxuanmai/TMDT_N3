@@ -10,7 +10,7 @@
     <tr>
       <td><strong><?= e($u['full_name']) ?></strong><?= $self ? ' <span class="badge">Bạn</span>' : '' ?><br><span class="small muted"><?= e($u['email']) ?></span></td>
       <td colspan="2">
-        <form class="row" method="post" action="<?= e(url('/admin/users/' . $u['id'])) ?>" data-confirm="Cập nhật quyền/trạng thái của <?= e($u['email']) ?>? Người này sẽ phải đăng nhập lại.">
+        <form class="row" style="flex-wrap:nowrap" method="post" action="<?= e(url('/admin/users/' . $u['id'])) ?>" data-confirm="Cập nhật quyền/trạng thái của <?= e($u['email']) ?>? Người này sẽ phải đăng nhập lại.">
           <?= csrf_field() ?>
           <select class="input" name="role" style="width:auto" aria-label="Vai trò" <?= $self ? 'disabled' : '' ?>><?php foreach ($roles as $k => $v): ?><option value="<?= $k ?>" <?= $u['role'] === $k ? 'selected' : '' ?>><?= e($v) ?></option><?php endforeach; ?></select>
           <select class="input" name="status" style="width:auto" aria-label="Trạng thái" <?= $self ? 'disabled' : '' ?>><option value="active">Hoạt động</option><option value="locked" <?= $u['status'] === 'locked' ? 'selected' : '' ?>>Khóa</option></select>

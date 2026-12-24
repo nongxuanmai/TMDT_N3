@@ -38,7 +38,7 @@ $hasReview = $o['payment_status'] === 'needs_review' || array_filter($attempts, 
       <h2 style="font-size:1.1rem">Sản phẩm (giá tại thời điểm đặt)</h2>
       <div class="table-wrap"><table class="table">
         <thead><tr><th>Sản phẩm</th><th>SKU</th><th class="num">Đơn giá</th><th class="num">SL</th><th class="num">Thành tiền</th></tr></thead>
-        <tbody><?php foreach ($items as $it): ?><tr><td><?= e($it['product_name']) ?><br><span class="small muted"><?= e($it['variant_name']) ?></span></td><td><?= e($it['sku_code']) ?></td><td class="num"><?= e(money((int) $it['unit_price'])) ?></td><td class="num"><?= (int) $it['quantity'] ?></td><td class="num"><?= e(money((int) $it['line_total'])) ?></td></tr><?php endforeach; ?></tbody>
+        <tbody><?php foreach ($items as $it): ?><tr><td><?= e($it['product_name']) ?><br><span class="small muted"><?= e($it['variant_name']) ?></span></td><td class="nowrap"><?= e($it['sku_code']) ?></td><td class="num"><?= e(money((int) $it['unit_price'])) ?></td><td class="num"><?= (int) $it['quantity'] ?></td><td class="num"><?= e(money((int) $it['line_total'])) ?></td></tr><?php endforeach; ?></tbody>
       </table></div>
       <p class="text-right" style="margin-top:10px">Tạm tính <?= e(money((int) $o['subtotal'])) ?> · Giảm <?= e(money((int) $o['discount_total'])) ?><?= $o['coupon_code'] ? ' (' . e($o['coupon_code']) . ')' : '' ?> · Ship <?= e(money((int) $o['shipping_fee'])) ?> · <strong>Tổng <?= e(money((int) $o['grand_total'])) ?></strong></p>
     </section>

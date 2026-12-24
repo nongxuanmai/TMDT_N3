@@ -21,8 +21,8 @@
     <div class="table-wrap" style="margin-top:10px"><table class="table">
       <thead><tr><th>Mã</th><th>Khách</th><th class="num">Tổng</th><th>Trạng thái</th></tr></thead>
       <tbody><?php foreach ($recentOrders as $o): ?>
-        <tr><td><a href="<?= e(url('/admin/orders/' . $o['id'])) ?>"><?= e($o['order_code']) ?></a><?= (int) $o['is_test'] ? ' <span class="badge badge--off">thử</span>' : '' ?></td><td><?= e($o['full_name']) ?></td><td class="num"><?= e(money((int) $o['grand_total'])) ?></td>
-          <td><span class="status status--<?= e($o['status']) ?>"><?= e(order_status_label($o['status'])) ?></span></td></tr>
+        <tr><td class="nowrap"><a href="<?= e(url('/admin/orders/' . $o['id'])) ?>"><?= e($o['order_code']) ?></a><?= (int) $o['is_test'] ? ' <span class="badge badge--off">thử</span>' : '' ?></td><td><?= e($o['full_name']) ?></td><td class="num"><?= e(money((int) $o['grand_total'])) ?></td>
+          <td class="nowrap"><span class="status status--<?= e($o['status']) ?>"><?= e(order_status_label($o['status'])) ?></span></td></tr>
       <?php endforeach; ?></tbody></table></div>
   </section>
   <?php endif; ?>

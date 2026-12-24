@@ -11,12 +11,12 @@
   <tbody>
   <?php foreach ($orders as $o): ?>
     <tr>
-      <td><a href="<?= e(url('/admin/orders/' . $o['id'])) ?>"><strong><?= e($o['order_code']) ?></strong></a><?= (int) $o['is_test'] ? '<br><span class="badge badge--off">Thử nghiệm</span>' : '' ?></td>
-      <td><?= e($o['full_name']) ?><br><span class="small muted"><?= e($o['recipient_phone']) ?></span></td>
+      <td class="nowrap"><a href="<?= e(url('/admin/orders/' . $o['id'])) ?>"><strong><?= e($o['order_code']) ?></strong></a><?= (int) $o['is_test'] ? '<br><span class="badge badge--off">Thử nghiệm</span>' : '' ?></td>
+      <td style="min-width:140px"><?= e($o['full_name']) ?><br><span class="small muted"><?= e($o['recipient_phone']) ?></span></td>
       <td class="nowrap"><?= e(fmt_datetime($o['created_at'])) ?></td>
       <td class="num"><?= e(money((int) $o['grand_total'])) ?></td>
-      <td><?= $o['payment_method'] === 'cod' ? 'COD' : 'Online' ?><br><span class="status status--<?= e($o['payment_status']) ?>"><?= e(payment_status_label($o['payment_status'])) ?></span></td>
-      <td><span class="status status--<?= e($o['status']) ?>"><?= e(order_status_label($o['status'])) ?></span></td>
+      <td class="nowrap"><?= $o['payment_method'] === 'cod' ? 'COD' : 'Online' ?><br><span class="status status--<?= e($o['payment_status']) ?>"><?= e(payment_status_label($o['payment_status'])) ?></span></td>
+      <td class="nowrap"><span class="status status--<?= e($o['status']) ?>"><?= e(order_status_label($o['status'])) ?></span></td>
     </tr>
   <?php endforeach; ?>
   <?php if (!$orders): ?><tr><td colspan="6" class="muted" style="text-align:center;padding:24px">Không có đơn phù hợp.</td></tr><?php endif; ?>

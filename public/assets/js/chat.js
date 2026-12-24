@@ -14,6 +14,14 @@
   const fab = document.querySelector('.chat-fab');
   let busy = false;
   let lastMessage = '';
+  const storeKey = 'lumiere_chat_turns_v1';
+
+  function loadStored() {
+    try { return JSON.parse(sessionStorage.getItem(storeKey) || '[]'); } catch (e) { return []; }
+  }
+  function saveStored(turns) {
+    try { sessionStorage.setItem(storeKey, JSON.stringify(turns.slice(-8))); } catch (e) { /* */ }
+  }
 
   function open(prompt) {
     panel.classList.add('is-open');
@@ -107,7 +115,7 @@
     }
     if (d.questions && d.questions.length) {
       const q = el('div', 'chat-quick'); q.style.padding = '8px 0 0'; q.style.background = 'transparent';
-      d.questions.forEach((t) => { const b = el('button', null, t); b.type = 'button'; b.addEventListener('click', () => { input.value = ''; input.focus(); input.placeholder = t; }); q.append(b); });
+      d.questions.forEach((t) => { const b = el('button', null, t); b.type = 'button'; b.addEventListener('click', () => { if (!input.value.trim()) input.placeholder = t; input.focus(); }); q.append(b); });
       msg.append(q);
     }
     const note = d.mode === 'basic' ? (d.notice || 'Chế độ gợi ý cơ bản (theo quy tắc).') : (d.notice || 'Trả lời bởi AI dựa trên dữ liệu cửa hàng; giá & tồn kho lấy từ hệ thống.');
@@ -137,6 +145,9 @@
       typing.remove();
       if (!data || !data.ok) throw new Error((data && data.error) || (res.status === 403 ? 'Phiên làm việc đã hết hạn, vui lòng tải lại trang.' : 'Trợ lý chưa phản hồi được.'));
       renderReply(data);
+      const turns = loadStored();
+      turns.push({ q: text, d: data });
+      saveStored(turns);
     } catch (e) {
       typing.remove();
       const err = el('div', 'msg msg--bot msg--error', e.message || 'Lỗi kết nối.');
@@ -149,10 +160,22 @@
     }
   }
 
-  form.addEventListener('submit', (e) => { e.preventDefault(); const t = input.value; input.value = ''; send(t); });
+  loadStored().forEach((t) => {
+    if (t && t.q && t.d) { body.append(el('div', 'msg msg--user', t.q)); renderReply(t.d); }
+  });
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    if (busy) return;
+    const t = input.value;
+    if (!t.trim()) return;
+    input.value = '';
+    send(t);
+  });
   input.addEventListener('keydown', (e) => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); form.requestSubmit(); } });
   $$('[data-chat-quick] button').forEach((b) => b.addEventListener('click', () => send(b.textContent)));
   $('[data-chat-reset]').addEventListener('click', async () => {
+    try { sessionStorage.removeItem(storeKey); } catch (e) { /* */ }
     try { await fetch(base + '/api/chat/reset', { method: 'POST', headers: { 'X-CSRF-Token': csrf(), 'Accept': 'application/json' }, credentials: 'same-origin' }); } catch (e) { /* */ }
     $$('.msg', body).slice(1).forEach((m) => m.remove());
   });

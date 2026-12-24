@@ -32,11 +32,18 @@ final class ChatController extends Controller
             Logger::error('Chat lỗi', ['error' => $e->getMessage()]);
             return $this->fail('Trợ lý tạm thời không phản hồi được, vui lòng thử lại.', 500);
         }
-        $history[] = ['role' => 'user', 'content' => mb_substr($msg, 0, 800)];
-        $history[] = ['role' => 'assistant', 'content' => mb_substr($res['answer'], 0, 800)];
-        $_SESSION['chat_history'] = array_slice($history, -8);
+        $aiConfigured = AiProviderFactory::make() !== null;
+        if ($res['mode'] === 'ai' || !$aiConfigured) {
+            $history[] = ['role' => 'user', 'content' => mb_substr($msg, 0, 800)];
+            $history[] = [
+                'role' => 'assistant',
+                'content' => mb_substr($res['answer'], 0, 800),
+                'product_ids' => array_values(array_map('intval', array_column($res['products'] ?? [], 'id'))),
+            ];
+            $_SESSION['chat_history'] = array_slice($history, -8);
+        }
         unset($res['rejected_ids']);
-        return $this->ok($res + ['ai_configured' => AiProviderFactory::make() !== null]);
+        return $this->ok($res + ['ai_configured' => $aiConfigured]);
     }
 
     public function reset(Request $r): Response

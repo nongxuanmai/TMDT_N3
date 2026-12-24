@@ -1,16 +1,17 @@
 <div class="toolbar"><span class="muted"><?= (int) $pager->total ?> mục</span><span class="spacer"></span>
   <a class="btn btn--accent btn--sm" href="<?= e(url('/admin/r/' . $c['name'] . '/create')) ?>"><?= icon('plus') ?> Thêm <?= e(mb_strtolower($c['label'])) ?></a></div>
 <div class="table-wrap"><table class="table">
-  <thead><tr><?php foreach ($c['list'] as $label): ?><th><?= e($label) ?></th><?php endforeach; ?><th></th></tr></thead>
+  <thead><tr><?php foreach ($c['list'] as $k => $label): $isNumCol = in_array($k, ['value', 'min_subtotal', 'sort_order'], true); ?><th<?= $isNumCol ? ' class="num"' : '' ?>><?= e($label) ?></th><?php endforeach; ?><th></th></tr></thead>
   <tbody>
   <?php foreach ($rows as $r): ?>
     <tr>
-      <?php foreach ($c['list'] as $k => $label): $val = $r[$k] ?? ''; ?>
-        <td>
+      <?php foreach ($c['list'] as $k => $label): $val = $r[$k] ?? ''; $isDate = str_ends_with($k, '_at'); $isNum = in_array($k, ['value', 'min_subtotal', 'sort_order'], true); ?>
+        <td<?= $isNum ? ' class="num"' : ($isDate ? ' class="nowrap"' : '') ?>>
           <?php if (str_starts_with($k, 'is_')): ?><?= (int) $val ? '<span class="badge badge--ok">Có</span>' : '<span class="badge badge--off">Không</span>' ?>
-          <?php elseif (str_ends_with($k, '_at')): ?><?= e(fmt_datetime($val)) ?>
+          <?php elseif ($isDate): ?><?= e(fmt_datetime($val)) ?>
           <?php elseif ($k === 'name' && $c['name'] === 'categories' && $r['parent_id']): ?>— <?= e($val) ?>
           <?php elseif (in_array($k, ['value', 'min_subtotal'], true) && !($k === 'value' && ($r['type'] ?? '') === 'percent')): ?><?= e(money((int) $val)) ?>
+          <?php elseif ($k === 'value' && ($r['type'] ?? '') === 'percent'): ?><?= (int) $val ?>%
           <?php else: ?><?= e(str_limit((string) $val, 70)) ?><?php endif; ?>
         </td>
       <?php endforeach; ?>

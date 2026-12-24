@@ -48,7 +48,7 @@
       <form method="post" action="<?= e(url('/gio-hang/ma-giam-gia')) ?>" class="row" style="margin-bottom:12px;flex-wrap:nowrap">
         <?= csrf_field() ?>
         <label class="sr-only" for="coupon">Mã giảm giá</label>
-        <input class="input" id="coupon" name="coupon_code" placeholder="Mã giảm giá" value="<?= e($c['coupon_code'] ?? '') ?>" maxlength="40" style="text-transform:uppercase">
+        <input class="input" id="coupon" name="coupon_code" placeholder="Mã giảm giá" value="<?= e($c['coupon_code'] ?? '') ?>" maxlength="40" style="text-transform:uppercase;min-width:0;flex:1">
         <?php if ($c['coupon'] || !empty($c['coupon_code'])): ?><button class="btn btn--light btn--sm" name="action" value="remove" type="submit">Bỏ</button><?php else: ?><button class="btn btn--outline btn--sm" type="submit">Áp dụng</button><?php endif; ?>
       </form>
       <?php if ($c['coupon_error']): ?><div class="alert alert--error small" style="margin-bottom:10px"><?= e($c['coupon_error']) ?></div><?php endif; ?>
