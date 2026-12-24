@@ -1,6 +1,14 @@
 <div class="container" style="margin-bottom:40px">
   <nav class="breadcrumb" aria-label="Đường dẫn"><ol><li><a href="<?= e(url('/')) ?>">Trang chủ</a></li><li><span aria-current="page">Tạp chí làm đẹp</span></li></ol></nav>
   <h1>Tạp chí làm đẹp</h1>
+  <?php if (!empty($topics)): ?>
+    <div class="pilltabs" role="navigation" aria-label="Lọc theo chủ đề" style="margin-bottom:18px">
+      <a href="<?= e(url('/bai-viet')) ?>" <?= $topic === '' ? 'aria-current="page"' : '' ?>>Tất cả</a>
+      <?php foreach ($topics as $t): ?>
+        <a href="<?= e(url('/bai-viet', ['topic' => $t])) ?>" <?= $topic === $t ? 'aria-current="page"' : '' ?>><?= e($t) ?></a>
+      <?php endforeach; ?>
+    </div>
+  <?php endif; ?>
   <?php if (!$items): ?><div class="empty">Chưa có bài viết.</div><?php endif; ?>
   <div class="grid grid--3">
     <?php foreach ($items as $a): ?>

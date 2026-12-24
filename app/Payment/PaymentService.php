@@ -180,6 +180,12 @@ final class PaymentService
             return 'error';
         }
         self::event($attemptId, $gatewayName, $r->txnRef, $source, true, $outcome, $msg . ' | ' . $r->message, $r->payload);
+        if ($outcome === 'applied_success' && $attemptId) {
+            $oid = (int) Database::value('SELECT order_id FROM payment_attempts WHERE id = ?', [$attemptId]);
+            if ($oid > 0) {
+                OrderService::sendConfirmationMail($oid);
+            }
+        }
         return $outcome;
     }
 

@@ -286,9 +286,30 @@
   $$('[data-autosubmit]').forEach((s) => s.addEventListener('change', () => s.form.submit()));
 
   // ---------------- Sao chép mã giảm giá
+  const fallbackCopy = (text) => {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.cssText = 'position:fixed;left:-9999px;opacity:0';
+    document.body.appendChild(ta);
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    ta.remove();
+    return ok;
+  };
   $$('[data-copy]').forEach((b) => b.addEventListener('click', async () => {
-    try { await navigator.clipboard.writeText(b.dataset.copy); toast('Đã sao chép mã ' + b.dataset.copy, 'success'); }
-    catch (e) { toast('Mã: ' + b.dataset.copy); }
+    const code = b.dataset.copy || '';
+    let copied = false;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      try { await navigator.clipboard.writeText(code); copied = true; } catch (e) { copied = false; }
+    }
+    if (!copied) copied = fallbackCopy(code);
+    if (!b.dataset.origLabel) b.dataset.origLabel = b.textContent;
+    b.textContent = 'Đã lưu ✓';
+    clearTimeout(b._copyTimer);
+    b._copyTimer = setTimeout(() => { b.textContent = b.dataset.origLabel; }, 2200);
+    toast(copied ? 'Đã sao chép mã ' + code : 'Mã giảm giá: ' + code, copied ? 'success' : 'info');
   }));
 
   // ---------------- Slider banner trang chủ (tự chuyển, dừng khi người dùng tương tác)

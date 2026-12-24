@@ -14,7 +14,7 @@ $k = static fn (int $vnd): string => $vnd >= 1000 ? number_format($vnd / 1000, 0
     $spPct = $spSku ? discount_percent((int) $spSku['price'], $spSku['compare_at_price'] !== null ? (int) $spSku['compare_at_price'] : null) : 0;
     $spAvail = (int) $sp['available'];
     $spFeatures = [];
-    foreach (preg_split('/\R/', (string) ($sp['description'] ?? '')) as $line) {
+    foreach (preg_split('/\R/u', (string) ($sp['description'] ?? '')) as $line) {
         if (str_starts_with($line, '- ') && !str_contains($line, 'demo')) { $spFeatures[] = trim(substr($line, 2)); }
     }
     $spFeatures = array_slice($spFeatures, 0, 3);

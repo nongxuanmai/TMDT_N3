@@ -4,6 +4,7 @@ namespace App\Services;
 use App\Core\App;
 use App\Core\Database;
 use App\Core\Logger;
+use App\Core\Mailer;
 use App\Core\ValidationException;
 use App\Payment\PaymentGatewayFactory;
 use PDOException;
@@ -187,7 +188,48 @@ final class OrderService
 
         CartService::removeMany(array_keys($cart));
         CartService::setCoupon(null);
+        if ($method === 'cod' && $res['created']) {
+            self::sendConfirmationMail((int) $res['id']);
+        }
         return ['order' => self::find($res['id']), 'created' => $res['created']];
+    }
+
+    /** Gửi email xác nhận đơn hàng (ghi file .eml khi MAIL_DRIVER=log). */
+    public static function sendConfirmationMail(int $orderId): void
+    {
+        try {
+            $o = Database::one(
+                'SELECT o.*, u.email, u.full_name FROM orders o JOIN users u ON u.id = o.user_id WHERE o.id = ?',
+                [$orderId]
+            );
+            if (!$o || empty($o['email'])) {
+                return;
+            }
+            $items = self::items($orderId);
+            $lines = [];
+            foreach ($items as $it) {
+                $variant = $it['variant_name'] ? ' (' . $it['variant_name'] . ')' : '';
+                $lines[] = '- ' . $it['product_name'] . $variant . ' x' . (int) $it['quantity'] . ': ' . money((int) $it['line_total']);
+            }
+            $addr = implode(', ', array_filter([$o['address_line'], $o['ward'], $o['district'], $o['province']]));
+            $payLabel = $o['payment_method'] === 'online'
+                ? 'Thanh toán trực tuyến (Đã thanh toán)'
+                : 'Thanh toán khi nhận hàng (COD)';
+            $body = "Xin chào {$o['full_name']},\n\n"
+                . "Đơn hàng {$o['order_code']} của bạn tại " . App::config('brand.name') . " đã được xác nhận.\n\n"
+                . "Phương thức thanh toán: {$payLabel}\n"
+                . "Người nhận: {$o['recipient_name']} - {$o['recipient_phone']}\n"
+                . "Địa chỉ giao hàng: {$addr}\n\n"
+                . "Chi tiết sản phẩm:\n" . implode("\n", $lines) . "\n\n"
+                . "Tạm tính: " . money((int) $o['subtotal']) . "\n"
+                . ((int) $o['discount_total'] > 0 ? "Giảm giá: -" . money((int) $o['discount_total']) . "\n" : '')
+                . "Phí giao hàng: " . ((int) $o['shipping_fee'] > 0 ? money((int) $o['shipping_fee']) : 'Miễn phí') . "\n"
+                . "Tổng thanh toán: " . money((int) $o['grand_total']) . "\n\n"
+                . "Xem chi tiết đơn hàng tại:\n" . App::absoluteUrl('/don-hang/' . $o['order_code']) . "\n";
+            Mailer::send($o['email'], 'Xác nhận đơn hàng ' . $o['order_code'] . ' - ' . App::config('brand.name'), $body);
+        } catch (\Throwable $e) {
+            Logger::warning('Gửi mail xác nhận đơn lỗi', ['order' => $orderId, 'error' => $e->getMessage()]);
+        }
     }
 
     private static function newCode(): string

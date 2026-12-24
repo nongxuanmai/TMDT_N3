@@ -167,7 +167,7 @@ function nl2p(?string $text): string
             $list = [];
         }
     };
-    foreach (preg_split('/\R/', $text) as $line) {
+    foreach (preg_split('/\R/u', $text) as $line) {
         $line = trim($line);
         if ($line === '') {
             $flushPara();

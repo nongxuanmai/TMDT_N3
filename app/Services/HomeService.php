@@ -252,7 +252,7 @@ final class HomeService
         return [
             'label' => 'Gợi ý tìm kiếm',
             'note' => null,
-            'items' => array_map(fn ($c) => ['term' => $c['name'], 'url' => url('/danh-muc/' . $c['slug']), 'image' => CatalogService::categoryImage($c)], $cats),
+            'items' => array_map(fn ($c) => ['term' => $c['name'], 'url' => url('/tim-kiem', ['q' => $c['name']]), 'image' => CatalogService::categoryImage($c)], $cats),
         ];
     }
 }

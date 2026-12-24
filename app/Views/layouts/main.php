@@ -14,7 +14,7 @@ $pageTitle = !empty($title) ? $title . ' | ' . $brand['name'] : $brand['name'] .
 <link rel="stylesheet" href="<?= e(asset('assets/css/app.css')) ?>">
 <style>:root{--brand:<?= e($brand['primary']) ?>;--accent:<?= e($brand['accent']) ?>}</style>
 </head>
-<body data-base="<?= e(rtrim(url('/'), '/')) ?>" data-viewer-src="<?= e(asset('assets/js/viewer3d.js')) ?>">
+<body id="top" data-base="<?= e(rtrim(url('/'), '/')) ?>" data-viewer-src="<?= e(asset('assets/js/viewer3d.js')) ?>">
 <?= App\Core\View::partial('partials/icons') ?>
 <a class="skip-link" href="#main">Bỏ qua tới nội dung chính</a>
 <?= App\Core\View::partial('partials/header') ?>

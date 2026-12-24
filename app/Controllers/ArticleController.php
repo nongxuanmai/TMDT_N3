@@ -11,10 +11,22 @@ final class ArticleController extends Controller
 {
     public function index(Request $r): Response
     {
-        $total = (int) Database::value("SELECT COUNT(*) FROM articles WHERE status='published' AND published_at <= NOW()" . \App\Services\HomeService::articleFilter());
+        $filter = \App\Services\HomeService::articleFilter();
+        $topic = trim((string) ($r->query['topic'] ?? ''));
+        $topics = Database::all("SELECT DISTINCT topic FROM articles WHERE status='published' AND published_at <= NOW()$filter AND topic IS NOT NULL AND topic <> '' ORDER BY topic");
+        $topicList = array_column($topics, 'topic');
+        $where = "status='published' AND published_at <= NOW()$filter";
+        $params = [];
+        if ($topic !== '' && in_array($topic, $topicList, true)) {
+            $where .= ' AND topic = ?';
+            $params[] = $topic;
+        } else {
+            $topic = '';
+        }
+        $total = (int) Database::value("SELECT COUNT(*) FROM articles WHERE $where", $params);
         $pager = new Paginator($total, 9, (int) ($r->query['page'] ?? 1));
-        $items = Database::all("SELECT * FROM articles WHERE status='published' AND published_at <= NOW()" . \App\Services\HomeService::articleFilter() . " ORDER BY published_at DESC LIMIT {$pager->perPage} OFFSET {$pager->offset}");
-        return $this->view('articles/index', ['title' => 'Tạp chí làm đẹp', 'items' => $items, 'pager' => $pager]);
+        $items = Database::all("SELECT * FROM articles WHERE $where ORDER BY published_at DESC LIMIT {$pager->perPage} OFFSET {$pager->offset}", $params);
+        return $this->view('articles/index', ['title' => 'Tạp chí làm đẹp', 'items' => $items, 'pager' => $pager, 'topics' => $topicList, 'topic' => $topic]);
     }
 
     public function show(Request $r, string $slug): Response

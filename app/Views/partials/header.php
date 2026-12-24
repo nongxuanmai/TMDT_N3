@@ -16,7 +16,7 @@ $q = isset($_GET['q']) && is_string($_GET['q']) ? $_GET['q'] : '';
     <a href="<?= e(url('/san-pham', ['has3d' => 1])) ?>"><?= icon('cube', 'icon icon--xs') ?> Xem sản phẩm 3D</a>
   </div>
 </div>
-<header class="site-header" id="top">
+<header class="site-header">
   <div class="container header-main">
     <button class="icon-btn menu-toggle" type="button" data-drawer-open aria-controls="drawer" aria-expanded="false" aria-label="Mở menu danh mục"><?= icon('menu') ?></button>
     <a class="logo" href="<?= e(url('/')) ?>" aria-label="<?= e($brand['name']) ?> - trang chủ">
