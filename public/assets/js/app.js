@@ -132,7 +132,7 @@
         input.setAttribute('aria-activedescendant', items[active].id || '');
       } else if (e.key === 'Enter' && active >= 0) {
         e.preventDefault(); items[active].click();
-      } else if (e.key === 'Escape') { close(); }
+      } else if (e.key === 'Escape') { e.preventDefault(); close(); }
     });
     document.addEventListener('click', (e) => { if (!search.contains(e.target)) close(); });
   }

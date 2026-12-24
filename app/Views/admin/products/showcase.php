@@ -7,7 +7,7 @@
     <?php foreach ($items as $m): ?>
       <tr>
         <td><img class="thumb" src="<?= e(media($m['poster_path'])) ?>" alt=""></td>
-        <td><a href="<?= e(url('/admin/products/' . $m['product_id'])) ?>#model"><?= e($m['name']) ?></a><?= $m['status'] !== 'active' ? ' <span class="badge badge--off">' . e($m['status']) . '</span>' : '' ?></td>
+        <td><a href="<?= e(url('/admin/products/' . $m['product_id'])) ?>#model"><?= e($m['name']) ?></a><?= $m['status'] !== 'active' ? ' <span class="badge badge--off">' . e(['inactive' => 'Ẩn', 'discontinued' => 'Ngừng bán'][$m['status']] ?? $m['status']) . '</span>' : '' ?></td>
         <td class="small"><code class="showcase-path" title="<?= e($m['glb_path']) ?>"><?= e($m['glb_path']) ?></code></td>
         <td><?= (int) $m['is_enabled'] ? '<span class="badge badge--ok">Bật</span>' : '<span class="badge badge--off">Tắt</span>' ?></td>
         <td><label class="check"><input type="checkbox" name="show[<?= (int) $m['id'] ?>]" value="1" <?= (int) $m['show_in_showcase'] ? 'checked' : '' ?>> Hiện</label></td>
