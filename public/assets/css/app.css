@@ -734,6 +734,14 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .chat-profile .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
 .chat-profile select, .chat-profile input { width: 100%; min-height: 34px; border: 1px solid var(--line); border-radius: 8px; padding: 4px 8px; font-size: .82rem; background: #fff; }
 .chat-profile .checks { display: flex; flex-wrap: wrap; gap: 4px 10px; margin-top: 6px; }
+/* Hồ sơ làn da: tự cuộn bên trong, không đẩy khung chat và ô nhập ra ngoài */
+.chat-body { min-height: 120px; }
+.chat-head, .chat-mode, .chat-quick, .chat-form { flex-shrink: 0; }
+.chat-profile { flex: 0 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; background: #fff; }
+.chat-profile[open] { max-height: 48%; }
+.chat-profile summary { position: sticky; top: -10px; background: #fff; padding: 2px 0; z-index: 1; }
+.chat-profile .checks label { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; cursor: pointer; }
+.chat-profile input[type="checkbox"] { width: 16px; height: 16px; min-height: 0; padding: 0; margin: 0; flex: none; accent-color: var(--brand); }
 .chat-form { display: flex; gap: 8px; padding: 10px 12px; border-top: 1px solid var(--line); }
 .chat-form textarea { flex: 1; resize: none; min-height: 44px; max-height: 110px; border: 1.5px solid var(--line); border-radius: 14px; padding: 10px 12px; font-size: .9rem; }
 .chat-form textarea:focus { outline: none; border-color: var(--brand); }
