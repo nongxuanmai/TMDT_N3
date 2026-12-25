@@ -327,6 +327,17 @@
     b._copyTimer = setTimeout(() => { b.textContent = b.dataset.origLabel; }, 2200);
     toast(copied ? 'Đã lưu & sao chép mã ' + code : 'Đã lưu mã: ' + code, copied ? 'success' : 'info');
   }));
+  $$('[data-voucher-cond]').forEach((b) => b.addEventListener('click', () => {
+    toast(b.dataset.voucherCond || '', 'info');
+  }));
+  const consumed = $('[data-consumed-coupon]');
+  if (consumed) {
+    const used = String(consumed.dataset.consumedCoupon || '').trim().toUpperCase();
+    try {
+      const left = loadSavedCoupons().filter((c) => c !== used);
+      localStorage.setItem(COUPON_STORE, JSON.stringify(left));
+    } catch (e) { /* bỏ qua */ }
+  }
   const savedBox = $('[data-saved-coupons]');
   const couponInput = $('#coupon');
   if (savedBox && couponInput && couponInput.form) {

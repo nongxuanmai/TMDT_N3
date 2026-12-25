@@ -1,5 +1,5 @@
 <?php $o = $order; ?>
-<div class="container" style="margin-bottom:40px">
+<div class="container" style="margin-bottom:40px"<?= (!empty($o['coupon_code']) && !in_array($o['status'], ['cancelled', 'expired'], true)) ? ' data-consumed-coupon="' . e($o['coupon_code']) . '"' : '' ?>>
   <nav class="breadcrumb" aria-label="Đường dẫn"><ol><li><a href="<?= e(url('/don-hang')) ?>">Đơn hàng của tôi</a></li><li><span aria-current="page"><?= e($o['order_code']) ?></span></li></ol></nav>
   <div class="row" style="justify-content:space-between">
     <h1 style="margin:0">Đơn hàng <?= e($o['order_code']) ?></h1>

@@ -364,7 +364,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .voucher__body { padding: 10px 12px; display: grid; gap: 1px; font-size: .78rem; color: var(--muted); }
 .voucher__top { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
 .voucher__code { color: var(--ink); font-size: .86rem; letter-spacing: .8px; }
-.voucher__cond { font-size: .7rem; color: var(--brand); text-decoration: underline dotted; cursor: help; }
+.voucher__cond { font-size: .74rem; color: var(--brand); text-decoration: underline dotted; cursor: pointer; background: none; border: 0; padding: 2px 0; }
 .voucher__value { color: var(--brand); font-size: 1rem; }
 .voucher__foot { display: flex; justify-content: space-between; align-items: center; gap: 6px; margin-top: 4px; }
 .voucher__btn { min-height: 28px; padding: 3px 12px; font-size: .74rem; white-space: nowrap; flex-shrink: 0; }

@@ -167,11 +167,14 @@ $k = static fn (int $vnd): string => $vnd >= 1000 ? number_format($vnd / 1000, 0
 <section class="section--tight">
   <div class="container">
     <div class="vouchers">
-      <?php foreach ($coupons as $c): ?>
+      <?php foreach ($coupons as $c):
+        $condText = ($c['description'] ?: ('Giảm ' . ($c['type'] === 'percent' ? (int) $c['value'] . '%' : money((int) $c['value'])) . ' cho đơn từ ' . money((int) $c['min_subtotal'])))
+          . ($c['ends_at'] ? ' · HSD: ' . fmt_date($c['ends_at']) : '');
+      ?>
         <div class="voucher">
           <div class="voucher__mark" aria-hidden="true"><span>L</span><small>LUMIÈRE</small></div>
           <div class="voucher__body">
-            <div class="voucher__top"><strong class="voucher__code"><?= e($c['code']) ?></strong><span class="voucher__cond" title="<?= e($c['description']) ?>">Điều kiện</span></div>
+            <div class="voucher__top"><strong class="voucher__code"><?= e($c['code']) ?></strong><button class="voucher__cond" type="button" data-voucher-cond="<?= e($condText) ?>" title="<?= e($condText) ?>">Điều kiện</button></div>
             <strong class="voucher__value">Giảm <?= $c['type'] === 'percent' ? (int) $c['value'] . '%' : e($k((int) $c['value'])) ?></strong>
             <span>Đơn hàng từ <?= e($k((int) $c['min_subtotal'])) ?></span>
             <?php if ($c['max_discount']): ?><span>Giảm tối đa <?= e($k((int) $c['max_discount'])) ?></span><?php endif; ?>
