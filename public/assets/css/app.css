@@ -261,7 +261,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .stage::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: linear-gradient(90deg, transparent, #c79a5b, transparent); }
 .stage__beam { position: absolute; z-index: -1; left: 50%; top: -10%; width: min(760px, 90vw); height: 95%; transform: translateX(-50%);
   background: linear-gradient(180deg, rgba(255,236,214,.28), rgba(255,236,214,0) 85%); clip-path: polygon(42% 0, 58% 0, 100% 100%, 0 100%); filter: blur(18px); pointer-events: none; }
-.stage__word { position: absolute; z-index: 0; left: 50%; top: 40%; transform: translate(-50%, -50%); font-family: var(--serif); font-weight: 700; letter-spacing: .08em;
+.stage__word { position: absolute; z-index: 0; left: 50%; top: 40%; transform: translate(-50%, -50%); font-family: var(--serif); font-weight: 700; font-variant-numeric: lining-nums tabular-nums; letter-spacing: .08em;
   font-size: clamp(5rem, 12.5vw, 12rem); line-height: 1; color: transparent; -webkit-text-stroke: 1.2px rgba(242,217,170,.2); white-space: nowrap; pointer-events: none; user-select: none; }
 .stage__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr) minmax(0, 1fr); gap: 28px; align-items: center; }
 .stage__eyebrow { display: inline-flex; align-items: center; gap: 7px; padding: 5px 12px; border-radius: 999px; border: 1px solid rgba(242,217,170,.45); color: #f2d9aa; font-size: .74rem; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; background: rgba(255,255,255,.05); }
@@ -281,7 +281,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
   background: radial-gradient(ellipse at 50% 40%, rgba(255,226,190,.35), rgba(90,26,44,.6) 60%, transparent 72%); box-shadow: 0 0 0 1.5px rgba(242,217,170,.55), 0 18px 40px -10px rgba(0,0,0,.8); }
 .stage__hint { display: inline-flex; align-items: center; gap: 6px; margin: 16px 0 0; font-size: .8rem; color: #d9bfc4; }
 .stage__buy { justify-self: end; width: 100%; max-width: 330px; padding: 22px; border-radius: 20px; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.14); backdrop-filter: blur(10px); box-shadow: 0 30px 60px -30px rgba(0,0,0,.7); display: grid; gap: 12px; }
-.stage__brand { font-family: var(--serif); letter-spacing: 3px; text-transform: uppercase; color: #f2d9aa; font-size: .95rem; }
+.stage__brand { font-family: var(--serif); font-variant-numeric: lining-nums tabular-nums; letter-spacing: 3px; text-transform: uppercase; color: #f2d9aa; font-size: .95rem; }
 .stage__price { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
 .stage__price strong { font-size: 2rem; color: #fff; line-height: 1; }
 .stage__price s { color: #c9a9b0; font-size: .95rem; }
@@ -329,7 +329,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .slide--image, .side-banner, .event__banner { position: relative; }
 .bannertext { position: absolute; left: 6%; top: 50%; transform: translateY(-50%); max-width: 52%; display: grid; gap: 6px; padding: 14px 16px; border-radius: 12px;
   background: rgba(255,255,255,.78); backdrop-filter: blur(6px); color: var(--ink); pointer-events: none; }
-.bannertext strong { font-family: var(--serif); font-size: clamp(1rem, 1.8vw, 1.45rem); line-height: 1.2; color: var(--brand); }
+.bannertext strong { font-family: var(--serif); font-variant-numeric: lining-nums tabular-nums; font-size: clamp(1rem, 1.8vw, 1.45rem); line-height: 1.2; color: var(--brand); }
 .bannertext span { font-size: .84rem; color: #5b4650; }
 .bannertext--hero { top: 42%; }
 .bannertext--hero strong { font-size: clamp(1.3rem, 3vw, 2.4rem); }
@@ -359,7 +359,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .voucher::before { top: -9px; } .voucher::after { bottom: -9px; }
 .voucher__mark { display: grid; place-items: center; background: var(--brand-50); border-right: 2px dashed color-mix(in srgb, var(--brand) 25%, white); }
 .voucher__mark { align-content: center; gap: 2px; }
-.voucher__mark span { width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; background: var(--brand); color: #f2d9aa; font-family: var(--serif); font-weight: 700; font-size: 1.25rem; }
+.voucher__mark span { width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; background: var(--brand); color: #f2d9aa; font-family: var(--serif); font-weight: 700; font-variant-numeric: lining-nums tabular-nums; font-size: 1.25rem; }
 .voucher__mark small { font-size: .52rem; letter-spacing: 1px; color: var(--brand); font-weight: 700; }
 .voucher__body { padding: 10px 12px; display: grid; gap: 1px; font-size: .78rem; color: var(--muted); }
 .voucher__top { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
@@ -416,7 +416,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .brandtabs { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 12px; scrollbar-width: thin; }
 .brandtabs button { flex: 1 0 130px; border: 1.5px solid var(--line); background: #fff; border-radius: 10px; cursor: pointer; opacity: .75; transition: all .2s; }
 .brandtabs button { display: grid; gap: 0; padding: 8px 6px; text-align: center; }
-.brandtabs__name { font-family: var(--serif); font-weight: 700; letter-spacing: 1.5px; font-size: .86rem; color: #4a2633; white-space: nowrap; }
+.brandtabs__name { font-family: var(--serif); font-weight: 700; font-variant-numeric: lining-nums tabular-nums; letter-spacing: 1.5px; font-size: .86rem; color: #4a2633; white-space: nowrap; }
 .brandtabs button small { font-size: .7rem; color: var(--muted); }
 .brandtabs button:hover { opacity: 1; }
 .brandtabs button[aria-selected="true"] { border-color: var(--brand); opacity: 1; background: var(--brand-50); box-shadow: 0 0 0 3px var(--brand-50); }
@@ -522,7 +522,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .brand-tile:hover { border-color: var(--brand); }
 .coupons { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 14px; }
 .coupon { display: flex; border-radius: 14px; background: #fff; border: 1px dashed color-mix(in srgb, var(--brand) 35%, white); overflow: hidden; }
-.coupon__left { background: var(--brand); color: #fff; padding: 14px; display: grid; place-items: center; font-weight: 700; font-family: var(--serif); font-size: 1.1rem; min-width: 92px; text-align: center; }
+.coupon__left { background: var(--brand); color: #fff; padding: 14px; display: grid; place-items: center; font-weight: 700; font-family: var(--serif); font-variant-numeric: lining-nums tabular-nums; font-size: 1.1rem; min-width: 92px; text-align: center; }
 .coupon__body { padding: 12px 14px; font-size: .84rem; display: grid; gap: 4px; }
 .coupon__code { font-weight: 700; letter-spacing: 1px; }
 .policies { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
@@ -650,6 +650,11 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .summary .total dd { color: var(--brand); }
 .ship-progress { height: 6px; background: var(--line); border-radius: 6px; overflow: hidden; margin: 6px 0 14px; }
 .ship-progress span { display: block; height: 100%; background: linear-gradient(90deg, var(--accent), var(--brand)); }
+.saved-coupons { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: -4px 0 12px; }
+.saved-coupons[hidden] { display: none; }
+.saved-coupons__label { font-size: .78rem; color: var(--muted); }
+.saved-coupon { border: 1px dashed var(--brand); background: var(--brand-50); color: var(--brand); border-radius: 999px; padding: 3px 10px; font-size: .76rem; font-weight: 600; cursor: pointer; transition: background .15s, color .15s; }
+.saved-coupon:hover, .saved-coupon.is-active { background: var(--brand); color: #fff; border-style: solid; }
 .mini-lines { display: grid; gap: 10px; margin-bottom: 14px; }
 .mini-line { display: grid; grid-template-columns: 54px 1fr auto; gap: 10px; align-items: center; font-size: .86rem; }
 .mini-line img { width: 54px; height: 54px; border-radius: 10px; object-fit: cover; background: var(--cream); }

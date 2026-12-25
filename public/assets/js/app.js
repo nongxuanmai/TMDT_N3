@@ -298,6 +298,21 @@
     ta.remove();
     return ok;
   };
+  const COUPON_STORE = 'lb_saved_coupons';
+  const loadSavedCoupons = () => {
+    try {
+      const raw = JSON.parse(localStorage.getItem(COUPON_STORE) || '[]');
+      return Array.isArray(raw) ? raw.filter((c) => typeof c === 'string' && /^[A-Z0-9_-]{2,40}$/.test(c)) : [];
+    } catch (e) { return []; }
+  };
+  const saveCoupon = (code) => {
+    const clean = String(code || '').trim().toUpperCase();
+    if (!/^[A-Z0-9_-]{2,40}$/.test(clean)) return;
+    try {
+      const list = [clean, ...loadSavedCoupons().filter((c) => c !== clean)].slice(0, 8);
+      localStorage.setItem(COUPON_STORE, JSON.stringify(list));
+    } catch (e) { /* bỏ qua nếu trình duyệt chặn localStorage */ }
+  };
   $$('[data-copy]').forEach((b) => b.addEventListener('click', async () => {
     const code = b.dataset.copy || '';
     let copied = false;
@@ -305,12 +320,38 @@
       try { await navigator.clipboard.writeText(code); copied = true; } catch (e) { copied = false; }
     }
     if (!copied) copied = fallbackCopy(code);
+    saveCoupon(code);
     if (!b.dataset.origLabel) b.dataset.origLabel = b.textContent;
     b.textContent = 'Đã lưu ✓';
     clearTimeout(b._copyTimer);
     b._copyTimer = setTimeout(() => { b.textContent = b.dataset.origLabel; }, 2200);
-    toast(copied ? 'Đã sao chép mã ' + code : 'Mã giảm giá: ' + code, copied ? 'success' : 'info');
+    toast(copied ? 'Đã lưu & sao chép mã ' + code : 'Đã lưu mã: ' + code, copied ? 'success' : 'info');
   }));
+  const savedBox = $('[data-saved-coupons]');
+  const couponInput = $('#coupon');
+  if (savedBox && couponInput && couponInput.form) {
+    const saved = loadSavedCoupons();
+    if (saved.length) {
+      const active = couponInput.value.trim().toUpperCase();
+      const label = document.createElement('span');
+      label.className = 'saved-coupons__label';
+      label.textContent = 'Mã đã lưu:';
+      savedBox.appendChild(label);
+      saved.forEach((code) => {
+        const chip = document.createElement('button');
+        chip.type = 'button';
+        chip.className = 'saved-coupon' + (code === active ? ' is-active' : '');
+        chip.textContent = code;
+        chip.setAttribute('aria-pressed', code === active ? 'true' : 'false');
+        chip.addEventListener('click', () => {
+          couponInput.value = code;
+          couponInput.form.submit(); // dùng form.submit() để không gửi nhầm nút "Bỏ" nếu đang có mã khác
+        });
+        savedBox.appendChild(chip);
+      });
+      savedBox.hidden = false;
+    }
+  }
 
   // ---------------- Slider banner trang chủ (tự chuyển, dừng khi người dùng tương tác)
   const slides = $('[data-slides]');

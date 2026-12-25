@@ -13,7 +13,6 @@ $footTree = App\Services\CatalogService::categoryTree();
         <?php if ($brand['address']): ?><li><?= icon('pin', 'icon icon--xs') ?> <?= e($brand['address']) ?></li><?php endif; ?>
       </ul>
       <img class="footer-logo" src="<?= e(asset($brand['logo'])) ?>" alt="<?= e($brand['name']) ?>" width="200" height="50">
-      <p class="small muted-light">Website bài tập lớn môn Phát triển ứng dụng Thương mại điện tử, không bán hàng thật. Tên thương hiệu, hình ảnh và thông tin sản phẩm thuộc về các nhãn hàng, chỉ dùng cho mục đích học tập; giá mang tính tham khảo.</p>
     </div>
     <div>
       <h4>Danh mục</h4>
@@ -64,7 +63,7 @@ $footTree = App\Services\CatalogService::categoryTree();
     </div>
   </div>
   <div class="container footer-bottom">
-    <span>© <?= date('Y') ?> <?= e($brand['name']) ?>. Nhóm An · Khánh · Mai · Huyền · Khải.</span>
+    <span>© <?= date('Y') ?> <?= e($brand['name']) ?>.</span>
     <a href="#top">Lên đầu trang ↑</a>
   </div>
 </footer>
