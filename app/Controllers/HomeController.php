@@ -17,7 +17,7 @@ final class HomeController extends Controller
             'heroBanners' => HomeService::banners('hero'),
             'sideBanners' => HomeService::banners('side', 2),
             'campaign' => HomeService::campaign(),
-            'coupons' => HomeService::coupons(4),
+            'coupons' => HomeService::coupons(20),
             'exploreTabs' => HomeService::exploreTabs(10),
             'spotlight' => HomeService::spotlight(),
             'hotCategories' => HomeService::hotCategories(13),

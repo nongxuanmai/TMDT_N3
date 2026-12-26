@@ -397,7 +397,7 @@
     start();
   }
 
-  // ---------------- Dải sản phẩm cuộn ngang: nút trái/phải
+  // ---------------- Dải cuộn ngang: nút trái/phải + kéo chuột (khi có data-rail-drag)
   $$('[data-rail]').forEach((rail) => {
     const track = $('[data-rail-track]', rail);
     const prev = $('[data-rail-prev]', rail); const next = $('[data-rail-next]', rail);
@@ -409,6 +409,33 @@
     const step = (dir) => track.scrollBy({ left: dir * track.clientWidth * 0.9, behavior: reduceMotion ? 'auto' : 'smooth' });
     prev.addEventListener('click', () => step(-1));
     next.addEventListener('click', () => step(1));
+    if (track.hasAttribute('data-rail-drag')) {
+      let down = false; let dragged = false; let startX = 0; let startLeft = 0;
+      track.addEventListener('pointerdown', (e) => {
+        if (e.pointerType !== 'mouse' || e.button !== 0) return;
+        down = true; dragged = false; startX = e.clientX; startLeft = track.scrollLeft;
+      });
+      window.addEventListener('pointermove', (e) => {
+        if (!down) return;
+        const dx = e.clientX - startX;
+        if (!dragged && Math.abs(dx) > 6) {
+          dragged = true;
+          track.classList.add('is-dragging');
+        }
+        if (dragged) track.scrollLeft = startLeft - dx;
+      });
+      window.addEventListener('pointerup', () => {
+        if (!down) return;
+        down = false;
+        track.classList.remove('is-dragging');
+        if (dragged) {
+          setTimeout(() => { dragged = false; }, 0);
+        }
+      });
+      track.addEventListener('click', (e) => {
+        if (dragged) { e.preventDefault(); e.stopPropagation(); }
+      }, true);
+    }
     track.addEventListener('scroll', update, { passive: true });
     if ('ResizeObserver' in window) new ResizeObserver(update).observe(track); else window.addEventListener('resize', update);
     update();

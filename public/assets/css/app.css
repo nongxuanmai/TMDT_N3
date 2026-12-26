@@ -353,8 +353,11 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .campaign.is-ended .countdown { opacity: .5; }
 
 /* Voucher */
-.vouchers { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 12px; }
-.voucher { position: relative; display: grid; grid-template-columns: 64px 1fr; background: #fff; border-radius: 12px; border: 1px solid var(--line); box-shadow: var(--shadow-sm); overflow: hidden; }
+.vouchers { grid-auto-columns: calc((100% - 3 * 12px) / 4); }
+.vouchers[data-rail-drag] { cursor: grab; }
+.vouchers[data-rail-drag].is-dragging { cursor: grabbing; scroll-behavior: auto; scroll-snap-type: none; user-select: none; }
+.rail--vouchers .rail__btn { top: 50%; transform: translateY(-50%); }
+.voucher { position: relative; display: grid; grid-template-columns: 64px 1fr; scroll-snap-align: start; background: #fff; border-radius: 12px; border: 1px solid var(--line); box-shadow: var(--shadow-sm); overflow: hidden; }
 .voucher::before, .voucher::after { content: ''; position: absolute; left: 56px; width: 16px; height: 16px; border-radius: 50%; background: var(--bg); border: 1px solid var(--line); }
 .voucher::before { top: -9px; } .voucher::after { bottom: -9px; }
 .voucher__mark { display: grid; place-items: center; background: var(--brand-50); border-right: 2px dashed color-mix(in srgb, var(--brand) 25%, white); }
@@ -778,7 +781,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 @media (max-width: 1080px) {
   .hero__grid { grid-template-columns: 1fr; }
-  .vouchers { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .vouchers { grid-auto-columns: calc((100% - 12px) / 2); }
   .hotcats { grid-template-columns: repeat(5, minmax(0, 1fr)); }
   .brandzone { grid-template-columns: minmax(0, 1fr); }
   .brandzone__banner { display: none; }
@@ -831,8 +834,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
   .hero__stage { min-height: 0; height: 100%; }
   .hero__side { grid-template-columns: 1fr 1fr; gap: 10px; }
   .hero__nav { display: none; }
-  .vouchers { grid-auto-flow: column; grid-template-columns: none; grid-auto-columns: 86%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; }
-  .voucher { scroll-snap-align: start; }
+  .vouchers { grid-auto-columns: 86%; padding-bottom: 6px; }
   .hotcats { grid-auto-flow: column; grid-template-columns: none; grid-template-rows: repeat(2, auto); grid-auto-columns: 84px; overflow-x: auto; gap: 12px; padding-bottom: 6px; }
   .hotcat__ring { width: 72px; height: 72px; }
   .hotcat__name { font-size: .76rem; }

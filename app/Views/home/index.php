@@ -166,25 +166,29 @@ $k = static fn (int $vnd): string => $vnd >= 1000 ? number_format($vnd / 1000, 0
 <?php if ($coupons): ?>
 <section class="section--tight">
   <div class="container">
-    <div class="vouchers">
-      <?php foreach ($coupons as $c):
-        $condText = ($c['description'] ?: ('Giảm ' . ($c['type'] === 'percent' ? (int) $c['value'] . '%' : money((int) $c['value'])) . ' cho đơn từ ' . money((int) $c['min_subtotal'])))
-          . ($c['ends_at'] ? ' · HSD: ' . fmt_date($c['ends_at']) : '');
-      ?>
-        <div class="voucher">
-          <div class="voucher__mark" aria-hidden="true"><span>L</span><small>LUMIÈRE</small></div>
-          <div class="voucher__body">
-            <div class="voucher__top"><strong class="voucher__code"><?= e($c['code']) ?></strong><button class="voucher__cond" type="button" data-voucher-cond="<?= e($condText) ?>" title="<?= e($condText) ?>">Điều kiện</button></div>
-            <strong class="voucher__value">Giảm <?= $c['type'] === 'percent' ? (int) $c['value'] . '%' : e($k((int) $c['value'])) ?></strong>
-            <span>Đơn hàng từ <?= e($k((int) $c['min_subtotal'])) ?></span>
-            <?php if ($c['max_discount']): ?><span>Giảm tối đa <?= e($k((int) $c['max_discount'])) ?></span><?php endif; ?>
-            <div class="voucher__foot">
-              <span class="small muted"><?= $c['ends_at'] ? 'HSD: ' . e(fmt_date($c['ends_at'])) : 'Không giới hạn thời gian' ?></span>
-              <button class="btn btn--sm voucher__btn" type="button" data-copy="<?= e($c['code']) ?>">Lưu mã</button>
+    <div class="rail rail--vouchers" data-rail>
+      <button class="rail__btn rail__btn--prev" type="button" data-rail-prev aria-label="Xem mã giảm giá trước"><?= icon('left') ?></button>
+      <div class="vouchers rail__track" data-rail-track data-rail-drag role="list" aria-label="Mã giảm giá" tabindex="0">
+        <?php foreach ($coupons as $c):
+          $condText = ($c['description'] ?: ('Giảm ' . ($c['type'] === 'percent' ? (int) $c['value'] . '%' : money((int) $c['value'])) . ' cho đơn từ ' . money((int) $c['min_subtotal'])))
+            . ($c['ends_at'] ? ' · HSD: ' . fmt_date($c['ends_at']) : '');
+        ?>
+          <div class="voucher" role="listitem">
+            <div class="voucher__mark" aria-hidden="true"><span>L</span><small>LUMIÈRE</small></div>
+            <div class="voucher__body">
+              <div class="voucher__top"><strong class="voucher__code"><?= e($c['code']) ?></strong><button class="voucher__cond" type="button" data-voucher-cond="<?= e($condText) ?>" title="<?= e($condText) ?>">Điều kiện</button></div>
+              <strong class="voucher__value">Giảm <?= $c['type'] === 'percent' ? (int) $c['value'] . '%' : e($k((int) $c['value'])) ?></strong>
+              <span>Đơn hàng từ <?= e($k((int) $c['min_subtotal'])) ?></span>
+              <?php if ($c['max_discount']): ?><span>Giảm tối đa <?= e($k((int) $c['max_discount'])) ?></span><?php endif; ?>
+              <div class="voucher__foot">
+                <span class="small muted"><?= $c['ends_at'] ? 'HSD: ' . e(fmt_date($c['ends_at'])) : 'Không giới hạn thời gian' ?></span>
+                <button class="btn btn--sm voucher__btn" type="button" data-copy="<?= e($c['code']) ?>">Lưu mã</button>
+              </div>
             </div>
           </div>
-        </div>
-      <?php endforeach; ?>
+        <?php endforeach; ?>
+      </div>
+      <button class="rail__btn rail__btn--next" type="button" data-rail-next aria-label="Xem mã giảm giá tiếp theo"><?= icon('right') ?></button>
     </div>
     <div class="center-link"><a class="link-under" href="<?= e(url('/khuyen-mai')) ?>">Xem tất cả ưu đãi</a></div>
   </div>
