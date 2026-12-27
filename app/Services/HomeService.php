@@ -135,16 +135,25 @@ final class HomeService
         );
     }
 
-    /** Sự kiện: banner + 2 sản phẩm của danh mục mà banner trỏ tới (/danh-muc/{slug}). */
+    /** Sự kiện: banner + 2 sản phẩm của danh mục/thương hiệu mà banner trỏ tới. */
     public static function events(): array
     {
         $out = [];
         foreach (self::banners('event', 2) as $b) {
             $items = [];
-            if (preg_match('#^/danh-muc/([a-z0-9-]+)$#', (string) $b['link_url'], $m)) {
+            $link = (string) $b['link_url'];
+            if (preg_match('#^/danh-muc/([a-z0-9-]+)$#', $link, $m)) {
                 $items = self::byCategory($m[1], 2)['items'];
-            } elseif ($b['link_url'] === '/khuyen-mai') {
+            } elseif (preg_match('#^/thuong-hieu/([a-z0-9-]+)$#', $link, $m)) {
+                $brand = Database::one('SELECT id FROM brands WHERE slug = ? AND is_active = 1', [$m[1]]);
+                if ($brand) {
+                    $items = CatalogService::search(['brand_ids' => [(int) $brand['id']], 'sort' => 'popular'], 1, 2)['items'];
+                }
+            } elseif ($link === '/khuyen-mai') {
                 $items = CatalogService::deals(2);
+            }
+            if (!$items) {
+                $items = CatalogService::bestSellers(2);
             }
             $out[] = ['banner' => $b, 'items' => $items];
         }
