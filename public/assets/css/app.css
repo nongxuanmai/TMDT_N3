@@ -353,7 +353,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .campaign.is-ended .countdown { opacity: .5; }
 
 /* Voucher */
-.vouchers { grid-auto-columns: calc((100% - 3 * 12px) / 4); }
+.rail__track.vouchers { grid-auto-columns: calc((100% - 3 * 12px) / 4); }
 .vouchers[data-rail-drag] { cursor: grab; }
 .vouchers[data-rail-drag].is-dragging { cursor: grabbing; scroll-behavior: auto; scroll-snap-type: none; user-select: none; }
 .rail--vouchers .rail__btn { top: 50%; transform: translateY(-50%); }
@@ -364,10 +364,10 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .voucher__mark { align-content: center; gap: 2px; }
 .voucher__mark span { width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; background: var(--brand); color: #f2d9aa; font-family: var(--serif); font-weight: 700; font-variant-numeric: lining-nums tabular-nums; font-size: 1.25rem; }
 .voucher__mark small { font-size: .52rem; letter-spacing: 1px; color: var(--brand); font-weight: 700; }
-.voucher__body { padding: 10px 12px; display: grid; gap: 1px; font-size: .78rem; color: var(--muted); }
+.voucher__body { padding: 10px 12px; min-width: 0; display: grid; gap: 1px; font-size: .78rem; color: var(--muted); }
 .voucher__top { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
 .voucher__code { color: var(--ink); font-size: .86rem; letter-spacing: .8px; }
-.voucher__cond { font-size: .74rem; color: var(--brand); text-decoration: underline dotted; cursor: pointer; background: none; border: 0; padding: 2px 0; }
+.voucher__cond { font-size: .74rem; color: var(--brand); text-decoration: underline dotted; cursor: pointer; background: none; border: 0; padding: 2px 0; white-space: nowrap; flex-shrink: 0; }
 .voucher__value { color: var(--brand); font-size: 1rem; }
 .voucher__foot { display: flex; justify-content: space-between; align-items: center; gap: 6px; margin-top: 4px; }
 .voucher__btn { min-height: 28px; padding: 3px 12px; font-size: .74rem; white-space: nowrap; flex-shrink: 0; }
@@ -781,7 +781,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 @media (max-width: 1080px) {
   .hero__grid { grid-template-columns: 1fr; }
-  .vouchers { grid-auto-columns: calc((100% - 12px) / 2); }
+  .rail__track.vouchers { grid-auto-columns: calc((100% - 12px) / 2); }
   .hotcats { grid-template-columns: repeat(5, minmax(0, 1fr)); }
   .brandzone { grid-template-columns: minmax(0, 1fr); }
   .brandzone__banner { display: none; }
@@ -834,7 +834,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
   .hero__stage { min-height: 0; height: 100%; }
   .hero__side { grid-template-columns: 1fr 1fr; gap: 10px; }
   .hero__nav { display: none; }
-  .vouchers { grid-auto-columns: 86%; padding-bottom: 6px; }
+  .rail__track.vouchers { grid-auto-columns: 86%; padding-bottom: 6px; }
   .hotcats { grid-auto-flow: column; grid-template-columns: none; grid-template-rows: repeat(2, auto); grid-auto-columns: 84px; overflow-x: auto; gap: 12px; padding-bottom: 6px; }
   .hotcat__ring { width: 72px; height: 72px; }
   .hotcat__name { font-size: .76rem; }
